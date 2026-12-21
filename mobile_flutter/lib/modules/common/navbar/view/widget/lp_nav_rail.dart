@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
+import 'package:lingua_play/core/components/glass.dart';
+
 import 'package:lingua_play/core/funcations/translation.dart';
 import 'package:lingua_play/modules/common/navbar/controller/navbar_bloc.dart';
 import 'package:lingua_play/modules/common/navbar/view/widget/nav_icon.dart';
@@ -15,39 +17,52 @@ class LpNavRail extends StatelessWidget {
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
     final current = context.select((NavbarBloc b) => b.state.index);
-    return DecoratedBox(
-      decoration: BoxDecoration(
-        color: scheme.surface,
-        border:
-            BorderDirectional(end: BorderSide(color: scheme.outlineVariant)),
+    final items = SizedBox(
+      width: 88,
+      child: Column(
+        children: [
+          const SizedBox(height: 12),
+          const BrandLoader(size: 36, animate: false),
+          Expanded(
+            child: Column(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                for (var i = 0; i < navItems.length; i++)
+                  _RailItem(
+                    item: navItems[i],
+                    selected: current == i,
+                    withBadge: i == profileTab,
+                    onTap: () =>
+                        context.read<NavbarBloc>().add(NavbarTabSelected(i)),
+                  ),
+              ],
+            ),
+          ),
+        ],
       ),
-      child: SafeArea(
+    );
+    // iOS: a floating glass column. Android: a frosted edge rail.
+    if (isCupertino(context)) {
+      return SafeArea(
         right: false,
-        child: SizedBox(
-          width: 88,
-          child: Column(
-            children: [
-              const SizedBox(height: 12),
-              const BrandLoader(size: 36, animate: false),
-              Expanded(
-                child: Column(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  children: [
-                    for (var i = 0; i < navItems.length; i++)
-                      _RailItem(
-                        item: navItems[i],
-                        selected: current == i,
-                        withBadge: i == profileTab,
-                        onTap: () => context
-                            .read<NavbarBloc>()
-                            .add(NavbarTabSelected(i)),
-                      ),
-                  ],
-                ),
-              ),
-            ],
+        child: Padding(
+          padding: const EdgeInsetsDirectional.fromSTEB(12, 12, 0, 12),
+          child: Glass(
+            borderRadius: BorderRadius.circular(30),
+            shadow: true,
+            child: items,
           ),
         ),
+      );
+    }
+    return Glass(
+      border: false,
+      child: DecoratedBox(
+        decoration: BoxDecoration(
+          border:
+              BorderDirectional(end: BorderSide(color: scheme.outlineVariant)),
+        ),
+        child: SafeArea(right: false, child: items),
       ),
     );
   }
