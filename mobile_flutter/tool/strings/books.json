@@ -1,0 +1,485 @@
+{
+  "books_subtitle": [
+    "Books in {lang}",
+    "كتب باللغة {lang}",
+    "Livres en {lang}",
+    "Bücher auf {lang}",
+    "Libros en {lang}"
+  ],
+  "books_import_txt": [
+    "Import a .txt book",
+    "استيراد كتاب ‎.txt",
+    "Importer un livre .txt",
+    "Ein .txt-Buch importieren",
+    "Importar un libro .txt"
+  ],
+  "books_search_hint": [
+    "Search by title or author",
+    "ابحث باسم الكتاب أو المؤلف",
+    "Chercher par titre ou auteur",
+    "Nach Titel oder Autor suchen",
+    "Busca por título o autor"
+  ],
+  "books_clear_search": [
+    "Clear search",
+    "مسح البحث",
+    "Effacer la recherche",
+    "Suche löschen",
+    "Borrar búsqueda"
+  ],
+  "books_continue": [
+    "Continue reading",
+    "تابع القراءة",
+    "Reprendre la lecture",
+    "Weiterlesen",
+    "Seguir leyendo"
+  ],
+  "books_categories": [
+    "Categories",
+    "الأقسام",
+    "Catégories",
+    "Kategorien",
+    "Categorías"
+  ],
+  "books_results": [
+    "Search results",
+    "نتائج البحث",
+    "Résultats",
+    "Suchergebnisse",
+    "Resultados"
+  ],
+  "books_load_more": [
+    "Load more",
+    "عرض المزيد",
+    "Afficher plus",
+    "Mehr laden",
+    "Cargar más"
+  ],
+  "books_empty": [
+    "No books found",
+    "لا توجد كتب",
+    "Aucun livre trouvé",
+    "Keine Bücher gefunden",
+    "No se encontraron libros"
+  ],
+  "books_percent_read": [
+    "{percent}% read",
+    "قُرئ {percent}%",
+    "{percent} % lu",
+    "{percent} % gelesen",
+    "{percent} % leído"
+  ],
+  "book_cat_popular": [
+    "Most read",
+    "الأكثر قراءة",
+    "Les plus lus",
+    "Meistgelesen",
+    "Más leídos"
+  ],
+  "book_cat_business": [
+    "Business",
+    "أعمال",
+    "Affaires",
+    "Wirtschaft",
+    "Negocios"
+  ],
+  "book_cat_success": [
+    "Success & self-growth",
+    "النجاح وتطوير الذات",
+    "Réussite et développement",
+    "Erfolg & Persönlichkeit",
+    "Éxito y crecimiento"
+  ],
+  "book_cat_economics": [
+    "Economics & money",
+    "الاقتصاد والمال",
+    "Économie et argent",
+    "Wirtschaft & Geld",
+    "Economía y dinero"
+  ],
+  "book_cat_management": [
+    "Management & marketing",
+    "الإدارة والتسويق",
+    "Gestion et marketing",
+    "Management & Marketing",
+    "Gestión y marketing"
+  ],
+  "book_cat_short": [
+    "Short stories",
+    "قصص قصيرة",
+    "Nouvelles",
+    "Kurzgeschichten",
+    "Relatos cortos"
+  ],
+  "book_cat_fiction": [
+    "Novels",
+    "روايات",
+    "Romans",
+    "Romane",
+    "Novelas"
+  ],
+  "book_cat_adventure": [
+    "Adventure",
+    "مغامرات",
+    "Aventure",
+    "Abenteuer",
+    "Aventura"
+  ],
+  "book_cat_scifi": [
+    "Science fiction",
+    "خيال علمي",
+    "Science-fiction",
+    "Science-Fiction",
+    "Ciencia ficción"
+  ],
+  "book_cat_easy": [
+    "Easy reads",
+    "قراءات سهلة للمبتدئين",
+    "Lectures faciles",
+    "Leichte Lektüre",
+    "Lecturas fáciles"
+  ],
+  "book_cat_history": [
+    "History & lives",
+    "التاريخ والسير",
+    "Histoire et biographies",
+    "Geschichte & Biografien",
+    "Historia y biografías"
+  ],
+  "book_cat_poetry": [
+    "Poetry",
+    "شعر",
+    "Poésie",
+    "Lyrik",
+    "Poesía"
+  ],
+  "book_cat_philosophy": [
+    "Philosophy",
+    "فلسفة",
+    "Philosophie",
+    "Philosophie",
+    "Filosofía"
+  ],
+  "book_cat_plays": [
+    "Plays",
+    "مسرحيات",
+    "Théâtre",
+    "Theaterstücke",
+    "Teatro"
+  ],
+  "reader_loading": [
+    "Downloading the book… only the first time",
+    "جارٍ تنزيل الكتاب… في المرة الأولى فقط",
+    "Téléchargement du livre… seulement la première fois",
+    "Buch wird geladen … nur beim ersten Mal",
+    "Descargando el libro… solo la primera vez"
+  ],
+  "reader_empty": [
+    "This book has no text",
+    "لا يحتوي هذا الكتاب على نص",
+    "Ce livre n'a pas de texte",
+    "Dieses Buch enthält keinen Text",
+    "Este libro no tiene texto"
+  ],
+  "reader_stop_reading": [
+    "Stop reading aloud",
+    "إيقاف القراءة الصوتية",
+    "Arrêter la lecture",
+    "Vorlesen stoppen",
+    "Detener la lectura"
+  ],
+  "reader_style": [
+    "Reading settings",
+    "إعدادات القراءة",
+    "Réglages de lecture",
+    "Leseeinstellungen",
+    "Ajustes de lectura"
+  ],
+  "reader_hint": [
+    "Tap a word for its meaning. Press and hold a paragraph to translate or simplify it.",
+    "اضغط على أي كلمة لترى معناها، واضغط مطولًا على الفقرة لترجمتها أو تبسيطها.",
+    "Touchez un mot pour son sens. Appuyez longuement sur un paragraphe pour le traduire ou le simplifier.",
+    "Tippe auf ein Wort für seine Bedeutung. Halte einen Absatz gedrückt, um ihn zu übersetzen oder zu vereinfachen.",
+    "Toca una palabra para ver su significado. Mantén pulsado un párrafo para traducirlo o simplificarlo."
+  ],
+  "reader_by": [
+    "by {author}",
+    "تأليف {author}",
+    "de {author}",
+    "von {author}",
+    "de {author}"
+  ],
+  "reader_left_min": [
+    "{min} min left",
+    "بقي {min} د",
+    "{min} min restantes",
+    "noch {min} Min.",
+    "quedan {min} min"
+  ],
+  "reader_left_hours": [
+    "{hours} h {min} min left",
+    "بقي {hours} س {min} د",
+    "{hours} h {min} min restantes",
+    "noch {hours} Std. {min} Min.",
+    "quedan {hours} h {min} min"
+  ],
+  "reader_the_end": [
+    "The end",
+    "النهاية",
+    "Fin",
+    "Ende",
+    "Fin"
+  ],
+  "reader_page_color": [
+    "Page colour",
+    "لون الصفحة",
+    "Couleur de page",
+    "Seitenfarbe",
+    "Color de página"
+  ],
+  "reader_theme_auto": [
+    "Auto",
+    "تلقائي",
+    "Auto",
+    "Auto",
+    "Auto"
+  ],
+  "reader_theme_paper": [
+    "Paper",
+    "ورق",
+    "Papier",
+    "Papier",
+    "Papel"
+  ],
+  "reader_theme_sepia": [
+    "Sepia",
+    "بني دافئ",
+    "Sépia",
+    "Sepia",
+    "Sepia"
+  ],
+  "reader_theme_night": [
+    "Night",
+    "ليلي",
+    "Nuit",
+    "Nacht",
+    "Noche"
+  ],
+  "reader_brightness": [
+    "Page brightness",
+    "إضاءة الصفحة",
+    "Luminosité",
+    "Helligkeit",
+    "Brillo"
+  ],
+  "reader_text_size": [
+    "Text size",
+    "حجم الخط",
+    "Taille du texte",
+    "Schriftgröße",
+    "Tamaño del texto"
+  ],
+  "reader_line_spacing": [
+    "Line spacing",
+    "تباعد الأسطر",
+    "Interligne",
+    "Zeilenabstand",
+    "Interlineado"
+  ],
+  "reader_margins": [
+    "Margins",
+    "الهوامش",
+    "Marges",
+    "Ränder",
+    "Márgenes"
+  ],
+  "reader_tight": [
+    "Tight",
+    "ضيق",
+    "Serré",
+    "Eng",
+    "Estrecho"
+  ],
+  "reader_normal": [
+    "Normal",
+    "عادي",
+    "Normal",
+    "Normal",
+    "Normal"
+  ],
+  "reader_loose": [
+    "Airy",
+    "واسع",
+    "Aéré",
+    "Luftig",
+    "Amplio"
+  ],
+  "reader_narrow": [
+    "Narrow",
+    "ضيقة",
+    "Étroites",
+    "Schmal",
+    "Estrechos"
+  ],
+  "reader_medium": [
+    "Medium",
+    "متوسطة",
+    "Moyennes",
+    "Mittel",
+    "Medios"
+  ],
+  "reader_wide": [
+    "Wide",
+    "واسعة",
+    "Larges",
+    "Breit",
+    "Anchos"
+  ],
+  "para_read_aloud": [
+    "Read it aloud",
+    "اقرأها بصوت عالٍ",
+    "La lire à voix haute",
+    "Vorlesen",
+    "Leerlo en voz alta"
+  ],
+  "para_translate": [
+    "Translate this paragraph",
+    "ترجم هذه الفقرة",
+    "Traduire ce paragraphe",
+    "Absatz übersetzen",
+    "Traducir este párrafo"
+  ],
+  "para_translation_title": [
+    "Translation",
+    "الترجمة",
+    "Traduction",
+    "Übersetzung",
+    "Traducción"
+  ],
+  "para_simplify": [
+    "Simplify to level {level}",
+    "بسّطها إلى مستوى {level}",
+    "Simplifier au niveau {level}",
+    "Auf Niveau {level} vereinfachen",
+    "Simplificar al nivel {level}"
+  ],
+  "para_simplified_title": [
+    "Easier version ({level})",
+    "نسخة أسهل ({level})",
+    "Version plus facile ({level})",
+    "Leichtere Fassung ({level})",
+    "Versión más fácil ({level})"
+  ],
+  "para_business": [
+    "The idea and how to use it",
+    "الفكرة وكيف أطبّقها",
+    "L'idée et comment l'appliquer",
+    "Die Idee und wie ich sie nutze",
+    "La idea y cómo aplicarla"
+  ],
+  "para_business_title": [
+    "The practical idea",
+    "الفكرة العملية",
+    "L'idée pratique",
+    "Die praktische Idee",
+    "La idea práctica"
+  ],
+  "para_explain": [
+    "Explain the grammar and phrases",
+    "اشرح القواعد والتعبيرات",
+    "Expliquer la grammaire et les expressions",
+    "Grammatik und Wendungen erklären",
+    "Explicar la gramática y las expresiones"
+  ],
+  "para_explain_title": [
+    "Explanation",
+    "الشرح",
+    "Explication",
+    "Erklärung",
+    "Explicación"
+  ],
+  "word_speak": [
+    "Pronounce",
+    "انطقها",
+    "Prononcer",
+    "Aussprechen",
+    "Pronunciar"
+  ],
+  "word_speak_slow": [
+    "Say it slowly",
+    "انطقها ببطء",
+    "Prononcer lentement",
+    "Langsam aussprechen",
+    "Pronunciar despacio"
+  ],
+  "word_loading": [
+    "Finding the meaning…",
+    "جارٍ جلب المعنى…",
+    "Recherche du sens…",
+    "Bedeutung wird gesucht …",
+    "Buscando el significado…"
+  ],
+  "word_loading_context": [
+    "Finding the meaning in this sentence…",
+    "جارٍ جلب المعنى في هذه الجملة…",
+    "Recherche du sens dans cette phrase…",
+    "Bedeutung in diesem Satz wird gesucht …",
+    "Buscando el significado en esta frase…"
+  ],
+  "word_listen_example": [
+    "Listen to the example",
+    "استمع إلى المثال",
+    "Écouter l'exemple",
+    "Beispiel anhören",
+    "Escuchar el ejemplo"
+  ],
+  "word_in_list": [
+    "In your words",
+    "في كلماتك",
+    "Dans tes mots",
+    "In deinen Wörtern",
+    "En tus palabras"
+  ],
+  "word_save": [
+    "Save to my words",
+    "احفظها في كلماتي",
+    "Ajouter à mes mots",
+    "Zu meinen Wörtern",
+    "Guardar en mis palabras"
+  ],
+  "word_saved_xp": [
+    "Saved to your words  +{xp} XP",
+    "حُفظت في كلماتك  +{xp} XP",
+    "Ajouté à tes mots  +{xp} XP",
+    "Zu deinen Wörtern hinzugefügt  +{xp} XP",
+    "Guardada en tus palabras  +{xp} XP"
+  ],
+  "word_already_saved": [
+    "This word is already saved",
+    "هذه الكلمة محفوظة من قبل",
+    "Ce mot est déjà enregistré",
+    "Dieses Wort ist schon gespeichert",
+    "Esta palabra ya está guardada"
+  ],
+  "word_save_failed": [
+    "Couldn't save it: {error}",
+    "تعذّر الحفظ: {error}",
+    "Échec de l'enregistrement : {error}",
+    "Speichern fehlgeschlagen: {error}",
+    "No se pudo guardar: {error}"
+  ],
+  "word_explain_sentence": [
+    "Explain the sentence",
+    "اشرح الجملة",
+    "Expliquer la phrase",
+    "Satz erklären",
+    "Explicar la frase"
+  ],
+  "word_explain_title": [
+    "Sentence explained",
+    "شرح الجملة",
+    "La phrase expliquée",
+    "Der Satz erklärt",
+    "La frase explicada"
+  ]
+}

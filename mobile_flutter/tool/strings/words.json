@@ -1,0 +1,373 @@
+{
+  "words_title": [
+    "My words",
+    "كلماتي",
+    "Mes mots",
+    "Meine Wörter",
+    "Mis palabras"
+  ],
+  "words_review": [
+    "Review",
+    "المراجعة",
+    "Révision",
+    "Wiederholen",
+    "Repaso"
+  ],
+  "words_none_due": [
+    "Nothing to review right now",
+    "لا توجد كلمات للمراجعة الآن",
+    "Rien à réviser pour l'instant",
+    "Gerade nichts zu wiederholen",
+    "Nada que repasar por ahora"
+  ],
+  "words_due_n": [
+    "Words waiting: {n}",
+    "كلمات تنتظرك: {n}",
+    "Mots en attente : {n}",
+    "Wartende Wörter: {n}",
+    "Palabras pendientes: {n}"
+  ],
+  "words_quiz": [
+    "Quiz",
+    "اختبار سريع",
+    "Quiz",
+    "Quiz",
+    "Quiz"
+  ],
+  "words_quiz_sub": [
+    "Pick the meaning",
+    "اختر المعنى",
+    "Choisis le sens",
+    "Wähle die Bedeutung",
+    "Elige el significado"
+  ],
+  "words_dictation": [
+    "Dictation",
+    "إملاء",
+    "Dictée",
+    "Diktat",
+    "Dictado"
+  ],
+  "words_dictation_sub": [
+    "Listen and type",
+    "استمع واكتب",
+    "Écoute et écris",
+    "Hören und tippen",
+    "Escucha y escribe"
+  ],
+  "words_search_hint": [
+    "Search your words",
+    "ابحث في كلماتك",
+    "Cherche dans tes mots",
+    "Deine Wörter durchsuchen",
+    "Busca en tus palabras"
+  ],
+  "words_filter_all": [
+    "All ({n})",
+    "الكل ({n})",
+    "Tous ({n})",
+    "Alle ({n})",
+    "Todas ({n})"
+  ],
+  "words_filter_due": [
+    "Due",
+    "مستحقة",
+    "À réviser",
+    "Fällig",
+    "Pendientes"
+  ],
+  "words_filter_learning": [
+    "Learning",
+    "قيد التعلّم",
+    "En cours",
+    "Am Lernen",
+    "Aprendiendo"
+  ],
+  "words_filter_mastered": [
+    "Mastered",
+    "محفوظة",
+    "Maîtrisés",
+    "Gelernt",
+    "Dominadas"
+  ],
+  "words_state_new": [
+    "New",
+    "جديدة",
+    "Nouveau",
+    "Neu",
+    "Nueva"
+  ],
+  "words_state_learning": [
+    "Learning",
+    "قيد التعلّم",
+    "En cours",
+    "Am Lernen",
+    "Aprendiendo"
+  ],
+  "words_state_due": [
+    "Due",
+    "مستحقة",
+    "À réviser",
+    "Fällig",
+    "Pendiente"
+  ],
+  "words_state_mastered": [
+    "Mastered",
+    "محفوظة",
+    "Maîtrisé",
+    "Gelernt",
+    "Dominada"
+  ],
+  "words_empty_title": [
+    "No words here",
+    "لا توجد كلمات هنا",
+    "Aucun mot ici",
+    "Hier sind keine Wörter",
+    "No hay palabras aquí"
+  ],
+  "words_empty_body": [
+    "Tap any word in a video or a book and save it.",
+    "اضغط على أي كلمة في فيديو أو كتاب واحفظها.",
+    "Touche un mot dans une vidéo ou un livre et enregistre-le.",
+    "Tippe in einem Video oder Buch auf ein Wort und speichere es.",
+    "Toca cualquier palabra de un vídeo o un libro y guárdala."
+  ],
+  "words_seen_in": [
+    "Seen in: {source}",
+    "وردت في: {source}",
+    "Vu dans : {source}",
+    "Gesehen in: {source}",
+    "Vista en: {source}"
+  ],
+  "words_next_now": [
+    "Next review: now · reviewed {reps} times",
+    "المراجعة التالية: الآن · رُوجعت {reps} مرة",
+    "Prochaine révision : maintenant · révisé {reps} fois",
+    "Nächste Wiederholung: jetzt · {reps}-mal wiederholt",
+    "Próximo repaso: ahora · repasada {reps} veces"
+  ],
+  "words_next_in_days": [
+    "Next review in {n} d · reviewed {reps} times",
+    "المراجعة التالية بعد {n} يوم · رُوجعت {reps} مرة",
+    "Prochaine révision dans {n} j · révisé {reps} fois",
+    "Nächste Wiederholung in {n} T. · {reps}-mal wiederholt",
+    "Próximo repaso en {n} d · repasada {reps} veces"
+  ],
+  "words_delete": [
+    "Delete the word",
+    "احذف الكلمة",
+    "Supprimer le mot",
+    "Wort löschen",
+    "Eliminar la palabra"
+  ],
+  "review_tap_to_see": [
+    "Remember the meaning? Tap to see it",
+    "هل تتذكر المعنى؟ اضغط لتراه",
+    "Tu te souviens du sens ? Touche pour le voir",
+    "Weißt du die Bedeutung? Tippe, um sie zu sehen",
+    "¿Recuerdas el significado? Toca para verlo"
+  ],
+  "review_flip": [
+    "Show the meaning",
+    "أظهر المعنى",
+    "Voir le sens",
+    "Bedeutung zeigen",
+    "Ver el significado"
+  ],
+  "review_again": [
+    "Forgot",
+    "نسيتها",
+    "Oublié",
+    "Vergessen",
+    "Olvidada"
+  ],
+  "review_hard": [
+    "Hard",
+    "صعبة",
+    "Difficile",
+    "Schwer",
+    "Difícil"
+  ],
+  "review_good": [
+    "Good",
+    "جيدة",
+    "Bien",
+    "Gut",
+    "Bien"
+  ],
+  "review_easy": [
+    "Easy",
+    "سهلة",
+    "Facile",
+    "Leicht",
+    "Fácil"
+  ],
+  "interval_minutes": [
+    "{n} min",
+    "{n} دقيقة",
+    "{n} min",
+    "{n} Min.",
+    "{n} min"
+  ],
+  "interval_hours": [
+    "{n} h",
+    "{n} ساعة",
+    "{n} h",
+    "{n} Std.",
+    "{n} h"
+  ],
+  "interval_days": [
+    "{n} d",
+    "{n} يوم",
+    "{n} j",
+    "{n} T.",
+    "{n} d"
+  ],
+  "interval_months": [
+    "{n} mo",
+    "{n} شهر",
+    "{n} mois",
+    "{n} Mon.",
+    "{n} m"
+  ],
+  "review_nothing_due": [
+    "Nothing to review right now",
+    "لا شيء للمراجعة الآن",
+    "Rien à réviser pour l'instant",
+    "Gerade nichts zu wiederholen",
+    "Nada que repasar por ahora"
+  ],
+  "review_done": [
+    "Review finished",
+    "انتهت المراجعة",
+    "Révision terminée",
+    "Wiederholung fertig",
+    "Repaso terminado"
+  ],
+  "review_done_body": [
+    "Cards: {n} · forgotten: {forgot} · +{xp} XP",
+    "البطاقات: {n} · المنسية: {forgot} · ‎+{xp} XP",
+    "Cartes : {n} · oubliées : {forgot} · +{xp} XP",
+    "Karten: {n} · vergessen: {forgot} · +{xp} XP",
+    "Tarjetas: {n} · olvidadas: {forgot} · +{xp} XP"
+  ],
+  "review_ok": [
+    "Done",
+    "تم",
+    "Terminé",
+    "Fertig",
+    "Listo"
+  ],
+  "quiz_too_few": [
+    "Save at least 4 words first",
+    "احفظ 4 كلمات على الأقل أولًا",
+    "Enregistre d'abord au moins 4 mots",
+    "Speichere zuerst mindestens 4 Wörter",
+    "Guarda primero al menos 4 palabras"
+  ],
+  "quiz_question_of": [
+    "Question {n} of {total}",
+    "السؤال {n} من {total}",
+    "Question {n} sur {total}",
+    "Frage {n} von {total}",
+    "Pregunta {n} de {total}"
+  ],
+  "quiz_what_means": [
+    "What does this word mean?",
+    "ما معنى هذه الكلمة؟",
+    "Que veut dire ce mot ?",
+    "Was bedeutet dieses Wort?",
+    "¿Qué significa esta palabra?"
+  ],
+  "quiz_which_word": [
+    "Which word means:",
+    "ما الكلمة التي تعني:",
+    "Quel mot veut dire :",
+    "Welches Wort bedeutet:",
+    "¿Qué palabra significa:"
+  ],
+  "quiz_result": [
+    "See the result",
+    "اعرض النتيجة",
+    "Voir le résultat",
+    "Ergebnis ansehen",
+    "Ver el resultado"
+  ],
+  "quiz_score": [
+    "Score: {score} / {total}",
+    "النتيجة: {score} من {total}",
+    "Score : {score} / {total}",
+    "Ergebnis: {score} / {total}",
+    "Puntuación: {score} / {total}"
+  ],
+  "quiz_perfect": [
+    "Not a single mistake!",
+    "ولا خطأ واحد!",
+    "Sans aucune faute !",
+    "Kein einziger Fehler!",
+    "¡Ni un solo error!"
+  ],
+  "quiz_keep_going": [
+    "Keep reviewing and it will get better.",
+    "واصل المراجعة وستتحسّن.",
+    "Continue à réviser, ça va venir.",
+    "Wiederhole weiter, dann wird es besser.",
+    "Sigue repasando y mejorarás."
+  ],
+  "quiz_another": [
+    "Another quiz",
+    "اختبار آخر",
+    "Un autre quiz",
+    "Noch ein Quiz",
+    "Otro quiz"
+  ],
+  "dictation_no_words": [
+    "Save words from videos or books first",
+    "احفظ كلمات من الفيديوهات أو الكتب أولًا",
+    "Enregistre d'abord des mots de vidéos ou de livres",
+    "Speichere zuerst Wörter aus Videos oder Büchern",
+    "Guarda primero palabras de vídeos o libros"
+  ],
+  "dictation_of": [
+    "Dictation {n}/{total}",
+    "إملاء {n}/{total}",
+    "Dictée {n}/{total}",
+    "Diktat {n}/{total}",
+    "Dictado {n}/{total}"
+  ],
+  "dictation_score": [
+    "Typed right: {good} of {total}",
+    "كتبتَ صحيحًا: {good} من {total}",
+    "Bien écrit : {good} sur {total}",
+    "Richtig getippt: {good} von {total}",
+    "Bien escritas: {good} de {total}"
+  ],
+  "dictation_listen": [
+    "Listen",
+    "استمع",
+    "Écouter",
+    "Anhören",
+    "Escuchar"
+  ],
+  "dictation_slow": [
+    "Slowly",
+    "ببطء",
+    "Lentement",
+    "Langsam",
+    "Despacio"
+  ],
+  "dictation_hint": [
+    "Type what you heard…",
+    "اكتب ما سمعته…",
+    "Écris ce que tu as entendu…",
+    "Tippe, was du gehört hast …",
+    "Escribe lo que oíste…"
+  ],
+  "dictation_check": [
+    "Check",
+    "صحّح",
+    "Vérifier",
+    "Prüfen",
+    "Comprobar"
+  ]
+}

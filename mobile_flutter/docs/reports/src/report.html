@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>LinguaPlay — الحقوق والتكلفة والخادم</title>
+<style>
+@font-face { font-family: Plex; src: url("../../../assets/fonts/IBMPlexSansArabic-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: Plex; src: url("../../../assets/fonts/IBMPlexSansArabic-Medium.ttf"); font-weight: 500; }
+@font-face { font-family: Plex; src: url("../../../assets/fonts/IBMPlexSansArabic-SemiBold.ttf"); font-weight: 600; }
+@font-face { font-family: Plex; src: url("../../../assets/fonts/IBMPlexSansArabic-Bold.ttf"); font-weight: 700; }
+@font-face { font-family: Literata; src: url("../../../assets/fonts/Literata-SemiBold.ttf"); font-weight: 600; }
+
+@page { size: A4; margin: 18mm 16mm 18mm 16mm; }
+:root {
+  --ink: #1d1b2e; --muted: #5d5a73; --rule: #dcd9ea; --soft: #f4f3fb;
+  --indigo: #3b36c4; --amber: #e8a92b; --high: #b42318; --mid: #b45309; --low: #2f7d4f;
+}
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { font-family: Plex, sans-serif; color: var(--ink); font-size: 10.5pt; line-height: 1.75; margin: 0; }
+.ltr { direction: ltr; unicode-bidi: isolate; font-family: Plex, sans-serif; }
+h1, h2, h3 { line-height: 1.35; margin: 0; }
+h2 { font-size: 17pt; font-weight: 700; color: var(--indigo); margin: 0 0 10pt; padding-top: 2pt; }
+h3 { font-size: 12pt; font-weight: 600; margin: 16pt 0 6pt; }
+p { margin: 0 0 8pt; max-width: 46em; }
+ul, ol { margin: 0 0 8pt; padding-inline-start: 18pt; max-width: 46em; }
+li { margin-bottom: 3pt; }
+section { break-before: page; }
+.note { color: var(--muted); font-size: 9.5pt; }
+
+/* Cover */
+.cover { height: 255mm; display: flex; flex-direction: column; justify-content: space-between; }
+.cover .brand { font-family: Literata, serif; font-size: 13pt; color: var(--indigo); letter-spacing: .02em; }
+.cover h1 { font-size: 30pt; font-weight: 700; line-height: 1.3; margin-top: 70mm; }
+.cover .sub { font-size: 13pt; color: var(--muted); margin-top: 8pt; max-width: 30em; }
+.cover .bar { height: 6pt; width: 60mm; background: var(--amber); border-radius: 3pt; margin-top: 16pt; }
+.cover .meta { font-size: 9.5pt; color: var(--muted); border-top: 1px solid var(--rule); padding-top: 8pt; }
+
+/* Summary blocks */
+.verdicts { display: grid; grid-template-columns: 1fr; gap: 8pt; margin: 6pt 0 12pt; }
+.verdict { border-inline-start: 4pt solid var(--indigo); background: var(--soft); padding: 8pt 12pt; border-radius: 0 6pt 6pt 0; }
+.verdict b { display: block; font-size: 11pt; margin-bottom: 2pt; }
+.verdict.warn { border-color: var(--high); }
+.verdict.money { border-color: var(--amber); }
+
+/* Tables */
+table { width: 100%; border-collapse: collapse; margin: 6pt 0 12pt; font-size: 9.5pt; break-inside: auto; }
+tr { break-inside: avoid; }
+th { text-align: start; font-weight: 600; color: var(--muted); border-bottom: 1.5px solid var(--ink); padding: 5pt 6pt; vertical-align: bottom; }
+td { border-bottom: 1px solid var(--rule); padding: 5pt 6pt; vertical-align: top; }
+td.num, th.num { text-align: left; direction: ltr; white-space: nowrap; font-variant-numeric: tabular-nums; }
+tr.total td { font-weight: 700; border-bottom: 1.5px solid var(--ink); }
+.risk { font-weight: 600; white-space: nowrap; }
+.risk.high { color: var(--high); } .risk.mid { color: var(--mid); } .risk.low { color: var(--low); }
+.tag { display: inline-block; font-size: 8.5pt; padding: 0 6pt; border-radius: 8pt; background: var(--soft); color: var(--indigo); }
+
+pre { direction: ltr; text-align: left; background: var(--soft); border-radius: 6pt; padding: 8pt 10pt; font-size: 8.5pt; line-height: 1.5; white-space: pre-wrap; margin: 4pt 0 10pt; font-family: Menlo, monospace; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 12pt; }
+.sources li { direction: ltr; text-align: left; font-size: 8.5pt; list-style: none; margin-inline-start: -18pt; }
+</style>
+</head>
+<body>
+
+<!-- ============ Cover ============ -->
+<div class="cover">
+  <div class="brand">LinguaPlay</div>
+  <div>
+    <h1>قبل الرفع على المتاجر:<br>الحقوق، والتكلفة الشهرية، والانتقال إلى NestJS</h1>
+    <div class="sub">مراجعة لما يستخدمه التطبيق اليوم، وما يلزم تغييره قبل النشر، وكم يكلّف تشغيله مع نمو عدد المستخدمين.</div>
+    <div class="bar"></div>
+  </div>
+  <div class="meta">ديسمبر 2026 · الأسعار بالدولار الأمريكي وتقريبية، جُمعت في 9 ديسمبر 2026 ويجب التحقق منها من صفحات الأسعار الرسمية قبل الاعتماد عليها.<br>هذه الوثيقة ليست استشارة قانونية؛ ما يخص الحقوق يحتاج مراجعة محامٍ متخصص في الملكية الفكرية قبل الإطلاق.</div>
+</div>
+
+<!-- ============ Summary ============ -->
+<section>
+<h2>الخلاصة</h2>
+<div class="verdicts">
+  <div class="verdict warn"><b>ثلاثة أشياء تمنع النشر كما هو الآن</b>
+    مفتاح Gemini موجود داخل التطبيق نفسه ويمكن استخراجه؛ مكتبة <span class="ltr">youtube_explode</span> تجمع بيانات YouTube بطريقة تخالف شروطه؛ وكلمات الأغاني من LRCLIB غير مرخّصة للاستخدام التجاري.</div>
+  <div class="verdict money"><b>التكلفة يحكمها الذكاء الاصطناعي، لا الخادم</b>
+    التقدير: بين <span class="ltr">$0.10</span> و<span class="ltr">$0.50</span> لكل مستخدم نشط شهريًا للذكاء الاصطناعي، مقابل سنتات قليلة للخادم وقاعدة البيانات. بالتالي يلزم حدّ استخدام لكل خطة واشتراك مدفوع قبل النمو.</div>
+  <div class="verdict"><b>الانتقال إلى NestJS ممكن، والأفضل أن يكون على مراحل</b>
+    بنية التطبيق (المستودعات خلف <span class="ltr">get_it</span>) تسمح بتبديل الخادم دون لمس الشاشات. أبدأ بخادم NestJS يمرّ عبره كل طلب ذكاء اصطناعي (يحل مشكلة المفتاح ويضبط الحصص)، ثم قنوات اللغات، ثم نقل البيانات والدخول. التقدير: 9 إلى 13 أسبوعًا لمطوّر واحد.</div>
+</div>
+
+<h3>ما يجب فعله قبل أول نشر</h3>
+<ol>
+  <li>نقل كل طلبات Gemini إلى الخادم (Supabase Edge Function أو NestJS) وإزالة المفتاح من التطبيق.</li>
+  <li>استبدال البحث وجلب البيانات من YouTube بـ YouTube Data API الرسمية، والاعتماد على Gemini لكتابة الترجمات بدل سحبها من YouTube.</li>
+  <li>إمّا ترخيص كلمات الأغاني من مزوّد مرخّص، أو تأجيل قسم الأغاني إلى أن يتوفر الترخيص.</li>
+  <li>حذف عبارة «Project Gutenberg» من أغلفة الكتب المولّدة، وتصفية الكتب حسب حالة حقوقها في الدول المستهدفة.</li>
+  <li>شاشة موافقة واضحة قبل إرسال صوت أو نص المستخدم إلى Google Gemini، وسياسة خصوصية، وحذف الحساب من داخل التطبيق.</li>
+  <li>تفعيل الفوترة في مشروع Gemini (الطبقة المجانية تسمح لـ Google باستخدام البيانات لتحسين منتجاتها).</li>
+</ol>
+</section>
+
+<!-- ============ Rights ============ -->
+<section>
+<h2>1. الحقوق قبل الرفع على المتاجر</h2>
+<p>الجدول يمرّ على كل مصدر محتوى أو خدمة يعتمد عليها التطبيق، ويقدّر خطره على قبول المتجر وعلى المسؤولية القانونية.</p>
+
+<table>
+  <thead><tr><th style="width:20%">العنصر</th><th style="width:30%">الوضع الحالي</th><th style="width:10%">الخطر</th><th>المطلوب</th></tr></thead>
+  <tbody>
+  <tr><td>كود التطبيق والتصميم</td><td>ملكك بالكامل.</td><td class="risk low">منخفض</td><td>أضف صفحة «تراخيص المصادر المفتوحة» (<span class="ltr">showLicensePage</span>) لأن المكتبات المستخدمة (MIT/BSD/Apache) تشترط ذكر تراخيصها.</td></tr>
+  <tr><td>الخطوط والأيقونات</td><td>Literata وIBM Plex Sans Arabic بترخيص OFL، وأيقونات Phosphor بترخيص MIT.</td><td class="risk low">منخفض</td><td>استخدام تجاري مسموح. أبقِ ملفات الترخيص مرفقة (موجودة في <span class="ltr">assets/fonts</span>).</td></tr>
+  <tr><td>البحث وبيانات الفيديو والترجمات من YouTube</td><td>عبر <span class="ltr">youtube_explode_dart</span>، وهي تقرأ صفحات YouTube مباشرة دون واجهة رسمية.</td><td class="risk high">مرتفع</td><td>شروط YouTube تمنع الوصول الآلي غير الرسمي، وGoogle Play يرفض التطبيقات التي تصل لمحتوى YouTube بطريقة تخالف شروطه. البديل: YouTube Data API v3 للبحث والبيانات. الترجمات لا تُتاح رسميًا إلا لصاحب الفيديو، فيُعتمد على Gemini لكتابتها (يرفع تكلفة الذكاء الاصطناعي).</td></tr>
+  <tr><td>تشغيل الفيديوهات</td><td>عبر مشغّل YouTube الرسمي (IFrame) داخل التطبيق.</td><td class="risk mid">متوسط</td><td>مسموح بشرط اتباع «الحد الأدنى من الوظائف»: حجم لا يقل عن 200×200، عدم حجب عناصر المشغّل، تعريف التطبيق في Referer (مطبّق)، وفحص حالة «مخصّص للأطفال» قبل التضمين. التطبيق حاليًا يُخفي ترجمات YouTube عبر أمر غير موثّق (<span class="ltr">unloadModule</span>)؛ راجعه لأنه قد يُعدّ تعديلًا على المشغّل.</td></tr>
+  <tr><td>كلمات الأغاني</td><td>من LRCLIB، وهي قاعدة يضيفها المستخدمون. ترخيص MIT يغطي برنامج LRCLIB فقط، لا الكلمات.</td><td class="risk high">مرتفع جدًا</td><td>كلمات الأغاني محمية بحقوق كتّابها وناشريها، وعرضها كاملة في تطبيق تجاري يحتاج ترخيصًا. الخيارات: ترخيص من مزوّد مثل Musixmatch أو LyricFind؛ أو قصر القسم على أغانٍ في الملك العام أو مرخّصة؛ أو تأجيل القسم.</td></tr>
+  <tr><td>فيديوهات الكاريوكي</td><td>فيديوهات يرفعها آخرون وتُشغَّل بالتضمين فقط.</td><td class="risk mid">متوسط</td><td>التضمين مسموح ما دام صاحب الفيديو فعّله، ولا يجوز التنزيل أو الحفظ (التطبيق لا يفعل ذلك). بعض النسخ تمنع التضمين، والتطبيق يتعامل مع ذلك الآن.</td></tr>
+  <tr><td>كتب Project Gutenberg</td><td>النصوص في الملك العام داخل الولايات المتحدة. الأغلفة المولّدة تكتب «Project Gutenberg».</td><td class="risk mid">متوسط</td><td>استخدام اسم Project Gutenberg تجاريًا يحتاج اتفاق رسوم، أما ذكره كمصدر فمسموح. احذف الاسم من الأغلفة واكتب «المصدر: Project Gutenberg» في صفحة الكتاب. بعض الكتب ما زالت محمية خارج أمريكا (مصر: حياة المؤلف + 50 سنة، الاتحاد الأوروبي: + 70)، فصفِّ حسب سنة وفاة المؤلف والدولة.</td></tr>
+  <tr><td>صوت المستخدم ونصوصه</td><td>تُرسل إلى Google Gemini للتقييم، والتسجيل يُحذف بعد التقييم.</td><td class="risk mid">متوسط</td><td>Apple (القاعدة 5.1.2(i) منذ نوفمبر 2025) تشترط شرح ما يُرسل، ولمن، وطلب الإذن داخل التطبيق قبل الإرسال. سياسة الخصوصية وحدها لا تكفي. وفي Google Play يلزم ملء نموذج «أمان البيانات».</td></tr>
+  <tr><td>الطبقة المجانية من Gemini</td><td>المشروع يعمل الآن على الحصة المجانية.</td><td class="risk mid">متوسط</td><td>في الطبقة المجانية قد تستخدم Google المدخلات لتحسين منتجاتها ويقرأها مراجعون بشريون. فعّل الفوترة قبل الإطلاق حتى تنطبق شروط الطبقة المدفوعة.</td></tr>
+  <tr><td>محتوى يولّده الذكاء الاصطناعي</td><td>الشروحات والاختبارات والتقييم.</td><td class="risk mid">متوسط</td><td>Google Play تشترط وسيلة داخل التطبيق للإبلاغ عن محتوى مولّد مسيء. أضف زر «إبلاغ» على بطاقات الذكاء الاصطناعي.</td></tr>
+  <tr><td>حذف الحساب</td><td>غير موجود داخل التطبيق.</td><td class="risk high">مطلوب</td><td>Apple وGoogle تشترطان حذف الحساب من داخل التطبيق إذا كان التطبيق يسمح بإنشائه.</td></tr>
+  <tr><td>الأطفال</td><td>في «اكتشف» رف لمحتوى الأطفال.</td><td class="risk mid">متوسط</td><td>إذا كان التطبيق موجّهًا لمن هم دون 13 سنة تنطبق سياسات العائلات وCOPPA. الأبسط: تصنيف التطبيق 13+ وتسمية الرف «للمبتدئين».</td></tr>
+  <tr><td>اسم LinguaPlay</td><td>غير مسجّل.</td><td class="risk mid">متوسط</td><td>ابحث عن علامات مسجّلة بنفس الاسم أو قريبة منه (WIPO وUSPTO ومكتب العلامات التجارية المصري) قبل الإطلاق، ثم سجّله إن كان متاحًا.</td></tr>
+  </tbody>
+</table>
+
+<h3>رسوم المتاجر</h3>
+<table>
+  <thead><tr><th>البند</th><th class="num">التكلفة</th><th>ملاحظة</th></tr></thead>
+  <tbody>
+    <tr><td>Apple Developer Program</td><td class="num">$99 / سنة</td><td>نحو $8.25 شهريًا.</td></tr>
+    <tr><td>Google Play Console</td><td class="num">$25 مرة واحدة</td><td>—</td></tr>
+    <tr><td>عمولة المتجر على الاشتراكات</td><td class="num">15%</td><td>للمطوّرين تحت مليون دولار سنويًا (برنامج Apple للشركات الصغيرة، ونسبة Google على الاشتراكات).</td></tr>
+  </tbody>
+</table>
+</section>
+
+<!-- ============ Costs ============ -->
+<section>
+<h2>2. التكلفة الشهرية حسب عدد المستخدمين</h2>
+<p>«المستخدم النشط» هنا هو من فتح التطبيق مرة على الأقل خلال الشهر. الأرقام تفترض بقاء Supabase كما هو، وانتقال طلبات الذكاء الاصطناعي إلى الخادم (لا يغيّر تكلفتها)، ونموذج <span class="ltr">gemini-3.5-flash-lite</span> بسعر تقريبي <span class="ltr">$0.30</span> لكل مليون رمز مُدخل و<span class="ltr">$2.50</span> لكل مليون رمز مُخرج.</p>
+
+<h3>تكلفة الذكاء الاصطناعي لمستخدم متوسط في الشهر</h3>
+<table>
+  <thead><tr><th>النشاط</th><th>الاستخدام المفترض</th><th class="num">رموز مُدخلة</th><th class="num">رموز مُخرجة</th></tr></thead>
+  <tbody>
+    <tr><td>شرح الكلمات (بطاقة الكلمة)</td><td>60 كلمة جديدة (المكرّر يأتي من الذاكرة المؤقتة)</td><td class="num">36,000</td><td class="num">18,000</td></tr>
+    <tr><td>توليد أسئلة الاختبارات</td><td>10 دفعات (بنك الأسئلة يعيد الاستخدام)</td><td class="num">15,000</td><td class="num">20,000</td></tr>
+    <tr><td>تقييم الكتابة والتحدث</td><td>6 مرات</td><td class="num">12,000</td><td class="num">5,000</td></tr>
+    <tr><td>كتابة ترجمات فيديو بلا ترجمة</td><td>فيديوهان × 10 دقائق (دقة منخفضة)</td><td class="num">120,000</td><td class="num">15,000</td></tr>
+    <tr><td>تقييم الأغاني</td><td>8 أغانٍ × 4 دقائق صوت</td><td class="num">72,000</td><td class="num">12,000</td></tr>
+    <tr class="total"><td>الإجمالي</td><td></td><td class="num">≈ 255,000</td><td class="num">≈ 70,000</td></tr>
+  </tbody>
+</table>
+<p>النتيجة: نحو <b class="ltr">$0.25</b> للمستخدم المتوسط شهريًا. المستخدم الخفيف نحو <span class="ltr">$0.08</span>، والكثيف نحو <span class="ltr">$0.75</span>. كتابة ترجمات الفيديو هي أغلى بند؛ وإذا استُبدلت <span class="ltr">youtube_explode</span> كما في الفصل الأول سيكبر هذا البند لأن ترجمات YouTube الجاهزة لن تكون متاحة.</p>
+
+<h3>الإجمالي الشهري حسب شريحة المستخدمين</h3>
+<p class="note">الأرقام عند الحد الأعلى لكل شريحة. عمود الذكاء الاصطناعي من <span class="ltr">$0.10</span> إلى <span class="ltr">$0.50</span> لكل مستخدم نشط.</p>
+<table>
+  <thead><tr><th>المستخدمون النشطون شهريًا</th><th>Supabase</th><th class="num">Supabase ($)</th><th class="num">الذكاء الاصطناعي ($)</th><th class="num">ثابت ($)</th><th class="num">الإجمالي ($)</th></tr></thead>
+  <tbody>
+    <tr><td>حتى 1,000</td><td>Pro مع Micro</td><td class="num">25</td><td class="num">100 – 500</td><td class="num">10</td><td class="num">135 – 535</td></tr>
+    <tr><td>1,000 – 10,000</td><td>Pro مع Small/Medium</td><td class="num">40 – 85</td><td class="num">1,000 – 5,000</td><td class="num">10</td><td class="num">1,050 – 5,100</td></tr>
+    <tr><td>10,000 – 50,000</td><td>Pro مع Large</td><td class="num">≈ 135</td><td class="num">5,000 – 25,000</td><td class="num">10</td><td class="num">5,150 – 25,150</td></tr>
+    <tr><td>50,000 – 100,000</td><td>Pro مع XL وتجاوز بيانات خارجة</td><td class="num">≈ 285</td><td class="num">10,000 – 50,000</td><td class="num">10</td><td class="num">10,300 – 50,300</td></tr>
+    <tr><td>100,000 – 500,000</td><td>Pro مع 2XL ورسوم كل مستخدم فوق 100 ألف</td><td class="num">1,000 – 2,000</td><td class="num">50,000 – 250,000</td><td class="num">10</td><td class="num">51,000 – 252,000</td></tr>
+  </tbody>
+</table>
+<p class="note">Supabase Pro: <span class="ltr">$25</span> شهريًا شاملة رصيد حوسبة <span class="ltr">$10</span>، و100 ألف مستخدم نشط، و250 GB بيانات خارجة؛ كل مستخدم إضافي <span class="ltr">$0.00325</span>. أسعار الحوسبة الأكبر تقريبية. «ثابت» = حساب Apple موزّعًا على الشهور ونطاق وبريد.</p>
+
+<h3>ما يعنيه ذلك للتسعير</h3>
+<ul>
+  <li>كل مستخدم نشط يكلّف بين <span class="ltr">$0.12</span> و<span class="ltr">$0.55</span> شهريًا تقريبًا. اشتراك بـ <span class="ltr">$4.99</span> (بعد عمولة 15%) يغطي حتى المستخدم الكثيف بهامش واضح.</li>
+  <li>الخطة المجانية تحتاج سقفًا: مثلًا 20 شرح كلمة، وفيديو واحد بلا ترجمة، وأغنيتان في الشهر. هذه السقوف لا تُطبَّق بأمان إلا من الخادم.</li>
+  <li>طرق خفض تكلفة الذكاء الاصطناعي: الذاكرة المؤقتة للقاموس وبنك الأسئلة (موجودان)؛ حفظ ترجمات الفيديو مرة واحدة لكل فيديو وتقاسمها بين المستخدمين؛ وBatch API (خصم نحو 50%) لملء بنك الأسئلة مسبقًا.</li>
+</ul>
+</section>
+
+<!-- ============ NestJS ============ -->
+<section>
+<h2>3. الانتقال من Supabase إلى NestJS، مع قنوات للغات</h2>
+
+<h3>ما يستخدمه التطبيق من Supabase اليوم</h3>
+<ul>
+  <li><b>الدخول:</b> بريد وكلمة مرور (Supabase Auth).</li>
+  <li><b>قاعدة البيانات:</b> 9 جداول، هي <span class="ltr">profiles, videos, video_progress, words, dictionary_cache, book_progress, daily_activity, question_bank, test_results</span>، تحميها سياسات RLS.</li>
+  <li><b>لا شيء آخر:</b> لا تخزين ملفات، ولا Realtime، ولا Edge Functions. طلبات الذكاء الاصطناعي تخرج من الهاتف مباشرة إلى Google.</li>
+</ul>
+<p>كل الوصول للبيانات يمر عبر <span class="ltr">Repository</span> و<span class="ltr">AuthRepository</span> المسجّلين في <span class="ltr">get_it</span>. لذلك يكفي تبديل هذين التطبيقين بعميل HTTP لخادم NestJS، دون تعديل الشاشات أو الـ Blocs.</p>
+
+<h3>المقصود بـ«قنوات اللغات»</h3>
+<p>فهمتها على أنها قناة محتوى لكل لغة تعلّم (الإنجليزية، الإسبانية، الألمانية، الفرنسية، ولغات تُضاف لاحقًا). كل قناة تحتوي فيديوهات وأغاني وكتبًا واختبارات منتقاة حسب المستوى، ويشترك فيها المتعلم، وتصله إشعارات حين يُضاف محتوى جديد. ويمكن أن تضم القناة لاحقًا غرفة نقاش لمتعلمي اللغة نفسها. إن كنت تقصد شيئًا آخر (مثل نسخة منفصلة من التطبيق لكل لغة) فالتصميم أدناه يتغير.</p>
+
+<h3>البنية المقترحة</h3>
+<div class="two">
+<div>
+<ul>
+  <li><b>AuthModule:</b> ‏JWT مع refresh tokens، أو الإبقاء على Supabase Auth في البداية والتحقق من توكناته في NestJS.</li>
+  <li><b>AiModule:</b> كل طلبات Gemini تمر من هنا. المفتاح يبقى على الخادم، مع حصص لكل خطة، ومنع إساءة الاستخدام، وذاكرة مؤقتة مشتركة.</li>
+  <li><b>ChannelsModule:</b> ‏REST للقنوات ومحتواها، وبوابة WebSocket (Socket.IO) بغرف <span class="ltr">lang:es</span> و<span class="ltr">channel:&lt;id&gt;</span>.</li>
+  <li><b>ContentModule وProgressModule:</b> الفيديوهات والكلمات والتقدم والنشاط اليومي.</li>
+  <li><b>AdminModule:</b> لوحة لاختيار محتوى القنوات ونشره.</li>
+</ul>
+</div>
+<div>
+<ul>
+  <li><b>قاعدة البيانات:</b> ‏PostgreSQL مع Prisma. الجداول الحالية تنتقل كما هي.</li>
+  <li><b>Redis:</b> ذاكرة مؤقتة، وتحديد معدل الطلبات، وربط Socket.IO بين أكثر من خادم.</li>
+  <li><b>BullMQ:</b> مهام طويلة في الخلفية، مثل كتابة ترجمات الفيديو مرة واحدة لكل فيديو.</li>
+  <li><b>تخزين ملفات</b> (S3 أو R2): مؤقت لملفات الصوت قبل التقييم.</li>
+</ul>
+</div>
+</div>
+
+<h3>جداول القنوات</h3>
+<pre>channels(id, lang, slug, title jsonb, kind, level_min, level_max, cover_url, is_active, sort)
+channel_items(id, channel_id, item_type, item_ref, level, position, published_at)
+channel_subscriptions(user_id, channel_id, created_at)
+-- later: channel_messages(id, channel_id, user_id, body, created_at)
+
+GET  /channels?lang=es&amp;level=B1
+GET  /channels/:id/items?cursor=…
+POST /channels/:id/subscribe
+WS   room "lang:es"  →  channel.item_published</pre>
+<p>في التطبيق: <span class="ltr">ChannelsRepository</span> جديد عبر <span class="ltr">get_it</span>، و<span class="ltr">ChannelsBloc</span>، وشاشة قنوات لكل لغة تعلّم. يصل إشعار المحتوى الجديد عبر <span class="ltr">DataBus</span> الموجود.</p>
+
+<h3>خطة الانتقال على مراحل</h3>
+<table>
+  <thead><tr><th>المرحلة</th><th>المحتوى</th><th class="num">المدة (مطوّر واحد)</th></tr></thead>
+  <tbody>
+    <tr><td>1. وسيط الذكاء الاصطناعي</td><td>NestJS أمام Gemini مع حصص وذاكرة مؤقتة. Supabase يبقى كما هو.</td><td class="num">1 – 2 أسابيع</td></tr>
+    <tr><td>2. القنوات</td><td>الجداول، والـ API، وWebSocket، ولوحة إدارة بسيطة، وشاشة القنوات في التطبيق.</td><td class="num">2 – 3 أسابيع</td></tr>
+    <tr><td>3. نقل البيانات</td><td>‏Endpoints للجداول التسعة، ونقل البيانات، واستبدال RLS بصلاحيات في الخادم.</td><td class="num">3 – 4 أسابيع</td></tr>
+    <tr><td>4. الدخول</td><td>‏Auth خاص (بريد، Google، Apple) ونقل الحسابات.</td><td class="num">2 أسبوع</td></tr>
+    <tr><td>5. التشغيل</td><td>اختبارات، ومراقبة، ونسخ احتياطي، ونشر.</td><td class="num">1 – 2 أسبوع</td></tr>
+    <tr class="total"><td>الإجمالي</td><td></td><td class="num">9 – 13 أسبوعًا</td></tr>
+  </tbody>
+</table>
+
+<h3>تكلفة تشغيل NestJS مقارنة بـ Supabase (بدون الذكاء الاصطناعي)</h3>
+<table>
+  <thead><tr><th>المستخدمون النشطون</th><th>NestJS: الخوادم + Postgres مُدار + Redis</th><th class="num">NestJS ($)</th><th class="num">Supabase ($)</th></tr></thead>
+  <tbody>
+    <tr><td>حتى 1,000</td><td>خادم صغير واحد + Postgres أساسي</td><td class="num">20 – 30</td><td class="num">25</td></tr>
+    <tr><td>حتى 10,000</td><td>خادمان + Postgres متوسط + Redis</td><td class="num">70 – 125</td><td class="num">40 – 85</td></tr>
+    <tr><td>حتى 50,000</td><td>3 خوادم + Postgres بنسخة احتياطية جاهزة + Redis</td><td class="num">200 – 380</td><td class="num">≈ 135</td></tr>
+    <tr><td>حتى 100,000</td><td>توسّع أفقي + قراءة من نسخة ثانية</td><td class="num">300 – 600</td><td class="num">≈ 285</td></tr>
+    <tr><td>حتى 500,000</td><td>عنقود خوادم + Postgres كبير</td><td class="num">1,000 – 2,500</td><td class="num">1,000 – 2,000</td></tr>
+  </tbody>
+</table>
+<p>NestJS لا يوفّر مالًا في البنية التحتية، ويضيف وقت تطوير ومسؤولية تشغيل (أمان، نسخ احتياطي، ترقيات). قيمته في التحكم: الحصص والاشتراكات، والقنوات وWebSocket، والمهام الطويلة، ومنطق الأعمال في مكان واحد. <b>التوصية:</b> نفّذ المرحلتين 1 و2 الآن مع إبقاء Supabase للبيانات والدخول، ثم قرّر المرحلتين 3 و4 حين يظهر سبب واضح (تكلفة، أو حاجة لا يغطيها Supabase).</p>
+</section>
+
+<!-- ============ Sources ============ -->
+<section>
+<h2>المصادر</h2>
+<p class="note">جُمعت في 9 ديسمبر 2026. بعض أرقام الأسعار من مواقع تجمع الأسعار، لا من الصفحات الرسمية، فيجب مراجعتها في الروابط الرسمية قبل اعتماد ميزانية.</p>
+<ul class="sources">
+  <li>Supabase pricing — https://supabase.com/pricing · https://uibakery.io/blog/supabase-pricing · https://www.jetadmin.io/blog/supabase-pricing-2026-guide-to-plans-limits-and-real-world-costs/</li>
+  <li>Gemini API pricing — https://ai.google.dev/gemini-api/docs/pricing · https://developer.puter.com/tutorials/gemini-api-pricing/ · https://www.aipricing.guru/models/gemini-3-1-flash-lite/</li>
+  <li>Gemini API terms (free vs paid data use) — https://ai.google.dev/gemini-api/terms · https://simonwillison.net/2024/Oct/17/gemini-terms-of-service</li>
+  <li>YouTube Required Minimum Functionality — https://developers.google.com/youtube/terms/required-minimum-functionality</li>
+  <li>YouTube Developer Policies — https://developers.google.com/youtube/terms/developer-policies</li>
+  <li>YoutubeExplode ToS discussion — https://www.github.com/Tyrrrz/YoutubeExplode/discussions/713</li>
+  <li>Apple App Review Guidelines — https://developer.apple.com/app-store/review/guidelines/</li>
+  <li>Apple 5.1.2(i) third-party AI — https://techcrunch.com/2025/11/13/apples-new-app-review-guidelines-clamp-down-on-apps-sharing-personal-data-with-third-party-ai · https://developer.apple.com/forums/thread/822961</li>
+  <li>Project Gutenberg permissions &amp; license — https://gutenberg.org/policy/permission · https://www.gutenberg.org/policy/license</li>
+  <li>LRCLIB — https://alternativeto.net/software/lrclib/about · https://www.blog.brightcoding.dev/2025/12/13/the-ultimate-guide-to-automating-synchronized-lyrics-for-your-music-library-2025/</li>
+  <li>DigitalOcean Managed PostgreSQL — https://www.digitalocean.com/pricing/managed-databases · https://render.com/articles/managed-postgresql-pricing-2026</li>
+</ul>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,226 @@
+{
+  "app_tagline": [
+    "Learn from the videos and books you love",
+    "تعلّم من الفيديوهات والكتب التي تحبها",
+    "Apprends avec les vidéos et les livres que tu aimes",
+    "Lerne mit Videos und Büchern, die du magst",
+    "Aprende con los vídeos y libros que te gustan"
+  ],
+  "try_again": [
+    "Try again",
+    "حاول مرة أخرى",
+    "Réessayer",
+    "Erneut versuchen",
+    "Reintentar"
+  ],
+  "back": [
+    "Back",
+    "رجوع",
+    "Retour",
+    "Zurück",
+    "Atrás"
+  ],
+  "next": [
+    "Next",
+    "التالي",
+    "Suivant",
+    "Weiter",
+    "Siguiente"
+  ],
+  "cancel": [
+    "Cancel",
+    "إلغاء",
+    "Annuler",
+    "Abbrechen",
+    "Cancelar"
+  ],
+  "save": [
+    "Save",
+    "حفظ",
+    "Enregistrer",
+    "Speichern",
+    "Guardar"
+  ],
+  "close": [
+    "Close",
+    "إغلاق",
+    "Fermer",
+    "Schließen",
+    "Cerrar"
+  ],
+  "later": [
+    "Later",
+    "لاحقًا",
+    "Plus tard",
+    "Später",
+    "Más tarde"
+  ],
+  "lang_name_en": [
+    "English",
+    "الإنجليزية",
+    "Anglais",
+    "Englisch",
+    "Inglés"
+  ],
+  "lang_name_es": [
+    "Spanish",
+    "الإسبانية",
+    "Espagnol",
+    "Spanisch",
+    "Español"
+  ],
+  "lang_name_de": [
+    "German",
+    "الألمانية",
+    "Allemand",
+    "Deutsch",
+    "Alemán"
+  ],
+  "lang_name_fr": [
+    "French",
+    "الفرنسية",
+    "Français",
+    "Französisch",
+    "Francés"
+  ],
+  "nav_read": [
+    "Read",
+    "قراءة",
+    "Lire",
+    "Lesen",
+    "Leer"
+  ],
+  "nav_watch": [
+    "Watch",
+    "مشاهدة",
+    "Regarder",
+    "Ansehen",
+    "Ver"
+  ],
+  "nav_tests": [
+    "Tests",
+    "اختبارات",
+    "Tests",
+    "Tests",
+    "Pruebas"
+  ],
+  "nav_profile": [
+    "Profile",
+    "حسابي",
+    "Profil",
+    "Profil",
+    "Perfil"
+  ],
+  "ai_no_key": [
+    "GEMINI_API_KEY is missing from env.json",
+    "مفتاح GEMINI_API_KEY غير موجود في env.json",
+    "GEMINI_API_KEY manque dans env.json",
+    "GEMINI_API_KEY fehlt in env.json",
+    "Falta GEMINI_API_KEY en env.json"
+  ],
+  "ai_timeout": [
+    "The AI took too long to answer. Try again.",
+    "تأخّر الذكاء الاصطناعي في الرد، حاول مرة أخرى.",
+    "L'IA a mis trop de temps à répondre. Réessaie.",
+    "Die KI hat zu lange gebraucht. Versuch es erneut.",
+    "La IA tardó demasiado en responder. Inténtalo de nuevo."
+  ],
+  "no_internet": [
+    "No internet connection",
+    "لا يوجد اتصال بالإنترنت",
+    "Pas de connexion Internet",
+    "Keine Internetverbindung",
+    "Sin conexión a Internet"
+  ],
+  "ai_unavailable": [
+    "The AI isn't available right now",
+    "الذكاء الاصطناعي غير متاح الآن",
+    "L'IA n'est pas disponible pour le moment",
+    "Die KI ist gerade nicht verfügbar",
+    "La IA no está disponible ahora"
+  ],
+  "ai_no_reply": [
+    "The AI didn't reply",
+    "لم يردّ الذكاء الاصطناعي",
+    "L'IA n'a pas répondu",
+    "Die KI hat nicht geantwortet",
+    "La IA no respondió"
+  ],
+  "ai_rate_limit": [
+    "You've reached the free AI limit for now. Wait a minute and try again.",
+    "بلغتَ حدّ الاستخدام المجاني للذكاء الاصطناعي الآن. انتظر دقيقة وحاول مرة أخرى.",
+    "Tu as atteint la limite gratuite de l'IA. Attends une minute et réessaie.",
+    "Du hast das kostenlose KI-Limit erreicht. Warte eine Minute und versuch es erneut.",
+    "Llegaste al límite gratuito de la IA. Espera un minuto e inténtalo de nuevo."
+  ],
+  "ai_bad_reply": [
+    "The AI's reply couldn't be read. Try again.",
+    "تعذّر فهم ردّ الذكاء الاصطناعي، حاول مرة أخرى.",
+    "La réponse de l'IA est illisible. Réessaie.",
+    "Die Antwort der KI war nicht lesbar. Versuch es erneut.",
+    "No se pudo leer la respuesta de la IA. Inténtalo de nuevo."
+  ],
+  "ai_bad_shape": [
+    "The AI's reply wasn't in the expected form",
+    "لم يأتِ ردّ الذكاء الاصطناعي بالشكل المتوقع",
+    "La réponse de l'IA n'a pas la forme attendue",
+    "Die Antwort der KI hatte nicht die erwartete Form",
+    "La respuesta de la IA no tiene la forma esperada"
+  ],
+  "ai_upload_failed": [
+    "The video couldn't be uploaded: {reason}",
+    "تعذّر رفع الفيديو: {reason}",
+    "Impossible d'envoyer la vidéo : {reason}",
+    "Das Video konnte nicht hochgeladen werden: {reason}",
+    "No se pudo subir el vídeo: {reason}"
+  ],
+  "ai_cant_read_video": [
+    "Gemini couldn't read this video. Try converting it to MP4.",
+    "لم يتمكّن Gemini من قراءة هذا الفيديو. جرّب تحويله إلى MP4.",
+    "Gemini n'a pas pu lire cette vidéo. Essaie de la convertir en MP4.",
+    "Gemini konnte dieses Video nicht lesen. Wandle es in MP4 um.",
+    "Gemini no pudo leer este vídeo. Prueba a convertirlo a MP4."
+  ],
+  "ai_video_slow": [
+    "Preparing the video took too long. Try again.",
+    "استغرق تجهيز الفيديو وقتًا طويلًا، حاول مرة أخرى.",
+    "La préparation de la vidéo a pris trop de temps. Réessaie.",
+    "Die Vorbereitung des Videos hat zu lange gedauert. Versuch es erneut.",
+    "Preparar el vídeo tardó demasiado. Inténtalo de nuevo."
+  ],
+  "books_load_failed": [
+    "The books couldn't be loaded ({code})",
+    "تعذّر تحميل الكتب ({code})",
+    "Impossible de charger les livres ({code})",
+    "Die Bücher konnten nicht geladen werden ({code})",
+    "No se pudieron cargar los libros ({code})"
+  ],
+  "book_not_on_device": [
+    "This book isn't on the device",
+    "هذا الكتاب غير موجود على الجهاز",
+    "Ce livre n'est pas sur l'appareil",
+    "Dieses Buch ist nicht auf dem Gerät",
+    "Este libro no está en el dispositivo"
+  ],
+  "book_download_failed": [
+    "The book couldn't be downloaded ({code})",
+    "تعذّر تنزيل الكتاب ({code})",
+    "Impossible de télécharger le livre ({code})",
+    "Das Buch konnte nicht heruntergeladen werden ({code})",
+    "No se pudo descargar el libro ({code})"
+  ],
+  "books_catalog_failed": [
+    "The book catalogue couldn't be loaded. Check your connection and try again.",
+    "تعذّر تحميل فهرس الكتب. تحقّق من الاتصال وحاول مرة أخرى.",
+    "Impossible de charger le catalogue. Vérifie ta connexion et réessaie.",
+    "Der Bücherkatalog konnte nicht geladen werden. Prüfe deine Verbindung.",
+    "No se pudo cargar el catálogo. Revisa tu conexión e inténtalo de nuevo."
+  ],
+  "list_separator": [
+    ", ",
+    "، ",
+    ", ",
+    ", ",
+    ", "
+  ]
+}

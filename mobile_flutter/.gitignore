@@ -1,0 +1,15 @@
+env.json
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+.idea/
+android/local.properties
+android/.gradle/
+
+# FVM Version Cache
+.fvm/
+# Release signing (never share)
+android/key.properties
+android/upload-keystore.jks

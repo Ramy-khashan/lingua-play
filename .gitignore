@@ -1,0 +1,26 @@
+# Dependencies and builds
+node_modules/
+dist/
+.angular/
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+coverage/
+
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+key.properties
+*.p8
+*.pem
+service-account*.json
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+*.iml

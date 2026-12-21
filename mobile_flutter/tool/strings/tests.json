@@ -1,0 +1,1479 @@
+{
+  "skill_grammar": [
+    "Grammar",
+    "القواعد",
+    "Grammaire",
+    "Grammatik",
+    "Gramática"
+  ],
+  "skill_vocabulary": [
+    "Vocabulary",
+    "المفردات",
+    "Vocabulaire",
+    "Wortschatz",
+    "Vocabulario"
+  ],
+  "skill_reading": [
+    "Reading",
+    "القراءة",
+    "Lecture",
+    "Lesen",
+    "Lectura"
+  ],
+  "skill_listening": [
+    "Listening",
+    "الاستماع",
+    "Écoute",
+    "Hören",
+    "Comprensión auditiva"
+  ],
+  "skill_writing": [
+    "Writing",
+    "الكتابة",
+    "Écriture",
+    "Schreiben",
+    "Escritura"
+  ],
+  "skill_speaking": [
+    "Speaking",
+    "التحدث",
+    "Expression orale",
+    "Sprechen",
+    "Expresión oral"
+  ],
+  "cefr_desc_a1": [
+    "Beginner: you understand and use very simple sentences about yourself and everyday needs.",
+    "مبتدئ: تفهم جملًا بسيطة جدًا عن نفسك واحتياجاتك اليومية وتستخدمها.",
+    "Débutant : tu comprends et utilises des phrases très simples sur toi et ton quotidien.",
+    "Anfänger: Du verstehst und verwendest sehr einfache Sätze über dich und den Alltag.",
+    "Principiante: entiendes y usas frases muy sencillas sobre ti y tu día a día."
+  ],
+  "cefr_desc_a2": [
+    "Elementary: you manage simple everyday situations like shopping or asking the way.",
+    "أساسي: تتعامل مع مواقف يومية سهلة كالتسوق والسؤال عن الطريق.",
+    "Élémentaire : tu te débrouilles dans des situations simples, comme faire des courses ou demander ton chemin.",
+    "Grundlagen: Du kommst in einfachen Alltagssituationen zurecht, etwa beim Einkaufen oder nach dem Weg fragen.",
+    "Elemental: te desenvuelves en situaciones cotidianas sencillas, como comprar o preguntar una dirección."
+  ],
+  "cefr_desc_b1": [
+    "Intermediate: you follow clear speech on familiar topics and can tell a story or give a simple opinion.",
+    "متوسط: تفهم الكلام الواضح في الموضوعات المألوفة، وتستطيع أن تروي الأحداث وتعبّر عن رأيك ببساطة.",
+    "Intermédiaire : tu comprends un discours clair sur des sujets familiers et peux raconter ou donner un avis simple.",
+    "Mittelstufe: Du verstehst klare Sprache zu vertrauten Themen und kannst erzählen oder einfach deine Meinung sagen.",
+    "Intermedio: entiendes un discurso claro sobre temas conocidos y puedes contar algo o dar una opinión sencilla."
+  ],
+  "cefr_desc_b2": [
+    "Upper intermediate: you talk fluently with native speakers and follow deeper articles and debates.",
+    "فوق المتوسط: تتحدث بطلاقة مع أهل اللغة، وتفهم مقالات ونقاشات أعمق.",
+    "Intermédiaire avancé : tu parles avec aisance avec des natifs et suis des articles et débats plus poussés.",
+    "Obere Mittelstufe: Du sprichst flüssig mit Muttersprachlern und verstehst anspruchsvollere Artikel und Diskussionen.",
+    "Intermedio alto: hablas con fluidez con nativos y sigues artículos y debates más complejos."
+  ],
+  "cefr_desc_c1": [
+    "Advanced: you use the language flexibly for work and study and catch implied meaning.",
+    "متقدم: تستخدم اللغة بمرونة في العمل والدراسة، وتفهم المعاني الضمنية.",
+    "Avancé : tu utilises la langue avec souplesse au travail et dans tes études, et saisis les sous-entendus.",
+    "Fortgeschritten: Du nutzt die Sprache flexibel in Beruf und Studium und verstehst auch Zwischentöne.",
+    "Avanzado: usas el idioma con soltura en el trabajo y los estudios, y captas lo que se da a entender."
+  ],
+  "cefr_desc_c2": [
+    "Mastery: close to a native speaker; you understand almost anything with ease.",
+    "إتقان: قريب من مستوى أهل اللغة، وتفهم كل شيء تقريبًا بسهولة.",
+    "Maîtrise : proche d’un natif, tu comprends presque tout sans effort.",
+    "Beherrschung: nahe an Muttersprachniveau; du verstehst fast alles mühelos.",
+    "Dominio: cerca de un nativo; entiendes casi todo con facilidad."
+  ],
+  "exam_grammar_general": [
+    "Grammar review",
+    "قواعد شاملة",
+    "Grammaire générale",
+    "Grammatik gemischt",
+    "Gramática general"
+  ],
+  "exam_grammar_general_sub": [
+    "All tenses and structures at your level",
+    "كل الأزمنة والتراكيب في مستواك",
+    "Tous les temps et structures à ton niveau",
+    "Alle Zeiten und Strukturen auf deinem Niveau",
+    "Todos los tiempos y estructuras de tu nivel"
+  ],
+  "exam_grammar_use_of_english": [
+    "Use of English",
+    "Use of English",
+    "Use of English",
+    "Use of English",
+    "Use of English"
+  ],
+  "exam_grammar_use_of_english_sub": [
+    "Like Cambridge exams: gap-fill and sentence transformation",
+    "على طريقة امتحانات كامبريدج: إكمال وتحويل جمل",
+    "Comme les examens Cambridge : textes à trous et transformations",
+    "Wie Cambridge-Prüfungen: Lückentexte und Satzumformungen",
+    "Como los exámenes Cambridge: huecos y transformaciones"
+  ],
+  "exam_grammar_error_spotting": [
+    "Spot the mistake",
+    "اكتشف الخطأ",
+    "Trouve l’erreur",
+    "Finde den Fehler",
+    "Encuentra el error"
+  ],
+  "exam_grammar_error_spotting_sub": [
+    "One sentence, one mistake: find where it is",
+    "جملة فيها خطأ واحد، حدّد مكانه",
+    "Une phrase, une erreur : trouve-la",
+    "Ein Satz, ein Fehler: finde ihn",
+    "Una frase, un error: encuéntralo"
+  ],
+  "exam_grammar_tenses": [
+    "Tenses only",
+    "الأزمنة فقط",
+    "Seulement les temps",
+    "Nur Zeitformen",
+    "Solo tiempos verbales"
+  ],
+  "exam_grammar_tenses_sub": [
+    "Focused practice on every tense",
+    "تدريب مركّز على كل الأزمنة",
+    "Entraînement ciblé sur tous les temps",
+    "Gezieltes Üben aller Zeitformen",
+    "Práctica centrada en todos los tiempos"
+  ],
+  "exam_vocabulary_general": [
+    "Vocabulary review",
+    "مفردات شاملة",
+    "Vocabulaire général",
+    "Wortschatz gemischt",
+    "Vocabulario general"
+  ],
+  "exam_vocabulary_general_sub": [
+    "Words and meanings at your level",
+    "كلمات ومعانٍ في مستواك",
+    "Mots et sens à ton niveau",
+    "Wörter und Bedeutungen auf deinem Niveau",
+    "Palabras y significados de tu nivel"
+  ],
+  "exam_vocabulary_collocations": [
+    "Collocations & phrasal verbs",
+    "التلازمات والأفعال المركّبة",
+    "Collocations et verbes à particule",
+    "Kollokationen und Partikelverben",
+    "Colocaciones y phrasal verbs"
+  ],
+  "exam_vocabulary_collocations_sub": [
+    "Words that go together",
+    "الكلمات التي تأتي معًا",
+    "Les mots qui vont ensemble",
+    "Wörter, die zusammengehören",
+    "Palabras que van juntas"
+  ],
+  "exam_vocabulary_idioms": [
+    "Idioms & expressions",
+    "التعابير الاصطلاحية",
+    "Expressions idiomatiques",
+    "Redewendungen",
+    "Modismos y expresiones"
+  ],
+  "exam_vocabulary_idioms_sub": [
+    "What native speakers really say",
+    "ما يقوله أهل اللغة فعلًا",
+    "Ce que disent vraiment les natifs",
+    "Was Muttersprachler wirklich sagen",
+    "Lo que dicen de verdad los nativos"
+  ],
+  "exam_vocabulary_business": [
+    "Business vocabulary",
+    "مفردات الأعمال",
+    "Vocabulaire des affaires",
+    "Wirtschaftswortschatz",
+    "Vocabulario de negocios"
+  ],
+  "exam_vocabulary_business_sub": [
+    "Meetings, emails, negotiation and marketing",
+    "الاجتماعات والرسائل والتفاوض والتسويق",
+    "Réunions, e-mails, négociation et marketing",
+    "Meetings, E-Mails, Verhandlungen und Marketing",
+    "Reuniones, correos, negociación y marketing"
+  ],
+  "exam_vocabulary_word_formation": [
+    "Word formation",
+    "تكوين الكلمات",
+    "Formation des mots",
+    "Wortbildung",
+    "Formación de palabras"
+  ],
+  "exam_vocabulary_word_formation_sub": [
+    "Noun, adjective or verb? success, successful…",
+    "اسم أم صفة أم فعل؟ success وsuccessful…",
+    "Nom, adjectif ou verbe ? success, successful…",
+    "Nomen, Adjektiv oder Verb? success, successful…",
+    "¿Sustantivo, adjetivo o verbo? success, successful…"
+  ],
+  "exam_reading_general": [
+    "Reading comprehension",
+    "فهم المقروء",
+    "Compréhension écrite",
+    "Leseverstehen",
+    "Comprensión lectora"
+  ],
+  "exam_reading_general_sub": [
+    "A text with questions about it",
+    "نص وأسئلة عليه",
+    "Un texte et des questions",
+    "Ein Text mit Fragen dazu",
+    "Un texto con preguntas"
+  ],
+  "exam_reading_ielts_reading": [
+    "IELTS Reading",
+    "IELTS Reading",
+    "IELTS Reading",
+    "IELTS Reading",
+    "IELTS Reading"
+  ],
+  "exam_reading_ielts_reading_sub": [
+    "True / False / Not Given and multiple choice",
+    "True / False / Not Given واختيار من متعدد",
+    "True / False / Not Given et QCM",
+    "True / False / Not Given und Multiple Choice",
+    "True / False / Not Given y opción múltiple"
+  ],
+  "exam_reading_toefl_reading": [
+    "TOEFL Reading",
+    "TOEFL Reading",
+    "TOEFL Reading",
+    "TOEFL Reading",
+    "TOEFL Reading"
+  ],
+  "exam_reading_toefl_reading_sub": [
+    "Academic text: main idea and inference",
+    "نص أكاديمي: الفكرة الرئيسة والاستنتاج",
+    "Texte académique : idée principale et déduction",
+    "Akademischer Text: Hauptgedanke und Schlussfolgerung",
+    "Texto académico: idea principal e inferencia"
+  ],
+  "exam_reading_news": [
+    "News & articles",
+    "أخبار ومقالات",
+    "Actualités et articles",
+    "Nachrichten und Artikel",
+    "Noticias y artículos"
+  ],
+  "exam_reading_news_sub": [
+    "Like newspapers and news sites",
+    "كالصحف والمواقع الإخبارية",
+    "Comme dans la presse",
+    "Wie in Zeitungen",
+    "Como en la prensa"
+  ],
+  "exam_reading_business": [
+    "Business reading",
+    "قراءة في الأعمال",
+    "Lecture professionnelle",
+    "Lesen im Beruf",
+    "Lectura de negocios"
+  ],
+  "exam_reading_business_sub": [
+    "Emails, reports and job adverts",
+    "رسائل وتقارير وإعلانات وظائف",
+    "E-mails, rapports et offres d’emploi",
+    "E-Mails, Berichte und Stellenanzeigen",
+    "Correos, informes y ofertas de empleo"
+  ],
+  "exam_listening_general": [
+    "Listening comprehension",
+    "فهم المسموع",
+    "Compréhension orale",
+    "Hörverstehen",
+    "Comprensión auditiva"
+  ],
+  "exam_listening_general_sub": [
+    "A conversation with questions about it",
+    "محادثة وأسئلة عليها",
+    "Une conversation et des questions",
+    "Ein Gespräch mit Fragen dazu",
+    "Una conversación con preguntas"
+  ],
+  "exam_listening_ielts_listening": [
+    "IELTS Listening",
+    "IELTS Listening",
+    "IELTS Listening",
+    "IELTS Listening",
+    "IELTS Listening"
+  ],
+  "exam_listening_ielts_listening_sub": [
+    "A booking or enquiry call full of details and numbers",
+    "مكالمة حجز أو استفسار فيها تفاصيل وأرقام",
+    "Un appel de réservation plein de détails et de chiffres",
+    "Ein Buchungsanruf voller Details und Zahlen",
+    "Una llamada de reserva llena de datos y números"
+  ],
+  "exam_listening_toefl_lecture": [
+    "Lecture (TOEFL)",
+    "محاضرة (TOEFL)",
+    "Cours magistral (TOEFL)",
+    "Vorlesung (TOEFL)",
+    "Clase magistral (TOEFL)"
+  ],
+  "exam_listening_toefl_lecture_sub": [
+    "Part of a university lecture",
+    "جزء من محاضرة جامعية",
+    "Un extrait de cours à l’université",
+    "Ausschnitt aus einer Vorlesung",
+    "Fragmento de una clase universitaria"
+  ],
+  "exam_listening_workplace": [
+    "At work",
+    "في العمل",
+    "Au travail",
+    "Im Beruf",
+    "En el trabajo"
+  ],
+  "exam_listening_workplace_sub": [
+    "A meeting or a work call",
+    "اجتماع أو مكالمة عمل",
+    "Une réunion ou un appel professionnel",
+    "Ein Meeting oder ein Arbeitsgespräch",
+    "Una reunión o una llamada de trabajo"
+  ],
+  "exam_writing_general": [
+    "Free writing",
+    "كتابة حرة",
+    "Écriture libre",
+    "Freies Schreiben",
+    "Escritura libre"
+  ],
+  "exam_writing_general_sub": [
+    "A topic at your level, corrected by AI",
+    "موضوع في مستواك يصححه الذكاء الاصطناعي",
+    "Un sujet à ton niveau, corrigé par l’IA",
+    "Ein Thema auf deinem Niveau, von der KI korrigiert",
+    "Un tema de tu nivel, corregido por la IA"
+  ],
+  "exam_writing_ielts_task2": [
+    "IELTS Writing Task 2",
+    "IELTS Writing Task 2",
+    "IELTS Writing Task 2",
+    "IELTS Writing Task 2",
+    "IELTS Writing Task 2"
+  ],
+  "exam_writing_ielts_task2_sub": [
+    "250-word opinion essay with an estimated band",
+    "مقال رأي من 250 كلمة مع Band تقريبي",
+    "Essai argumenté de 250 mots avec une note estimée",
+    "Meinungsaufsatz mit 250 Wörtern und geschätztem Band",
+    "Ensayo de opinión de 250 palabras con banda estimada"
+  ],
+  "exam_writing_letter": [
+    "Letter",
+    "رسالة",
+    "Lettre",
+    "Brief",
+    "Carta"
+  ],
+  "exam_writing_letter_sub": [
+    "A formal or personal letter, like IELTS General",
+    "رسالة رسمية أو شخصية على طريقة IELTS General",
+    "Une lettre formelle ou personnelle, comme l’IELTS General",
+    "Ein formeller oder persönlicher Brief wie im IELTS General",
+    "Una carta formal o personal, como en IELTS General"
+  ],
+  "exam_writing_business_email": [
+    "Work email",
+    "رسالة عمل",
+    "E-mail professionnel",
+    "Geschäfts-E-Mail",
+    "Correo de trabajo"
+  ],
+  "exam_writing_business_email_sub": [
+    "An email to a client, manager or colleague",
+    "رسالة إلى عميل أو مدير أو زميل",
+    "Un e-mail à un client, un manager ou un collègue",
+    "Eine E-Mail an Kunden, Chef oder Kollegen",
+    "Un correo a un cliente, jefe o compañero"
+  ],
+  "exam_speaking_general": [
+    "Free speaking",
+    "تحدث حر",
+    "Expression libre",
+    "Freies Sprechen",
+    "Expresión libre"
+  ],
+  "exam_speaking_general_sub": [
+    "Talk about a topic and the AI rates you",
+    "تحدث في موضوع ويقيّمك الذكاء الاصطناعي",
+    "Parle d’un sujet, l’IA t’évalue",
+    "Sprich über ein Thema, die KI bewertet dich",
+    "Habla de un tema y la IA te evalúa"
+  ],
+  "exam_speaking_ielts_part2": [
+    "IELTS Speaking Part 2",
+    "IELTS Speaking Part 2",
+    "IELTS Speaking Part 2",
+    "IELTS Speaking Part 2",
+    "IELTS Speaking Part 2"
+  ],
+  "exam_speaking_ielts_part2_sub": [
+    "Cue card: talk for one to two minutes",
+    "بطاقة موضوع: تحدث من دقيقة إلى دقيقتين",
+    "Carte sujet : parle une à deux minutes",
+    "Themenkarte: ein bis zwei Minuten sprechen",
+    "Tarjeta de tema: habla de uno a dos minutos"
+  ],
+  "exam_speaking_interview": [
+    "Job interview",
+    "مقابلة عمل",
+    "Entretien d’embauche",
+    "Vorstellungsgespräch",
+    "Entrevista de trabajo"
+  ],
+  "exam_speaking_interview_sub": [
+    "Answer an interview question",
+    "أجب عن سؤال مقابلة",
+    "Réponds à une question d’entretien",
+    "Beantworte eine Interviewfrage",
+    "Responde a una pregunta de entrevista"
+  ],
+  "exam_speaking_opinion": [
+    "What do you think?",
+    "ما رأيك؟",
+    "Qu’en penses-tu ?",
+    "Was meinst du?",
+    "¿Qué opinas?"
+  ],
+  "exam_speaking_opinion_sub": [
+    "Like IELTS Part 3: discuss and defend your view",
+    "على طريقة IELTS Part 3: ناقش ودافع عن رأيك",
+    "Comme l’IELTS Part 3 : discute et défends ton avis",
+    "Wie IELTS Part 3: diskutiere und verteidige deine Meinung",
+    "Como IELTS Part 3: debate y defiende tu opinión"
+  ],
+  "task_writing_a1_0": [
+    "",
+    "اكتب رسالة إلى صديق جديد: اسمك، وأين تسكن، وماذا تحب أن تفعل.",
+    "Écris un court message à un nouvel ami : ton nom, où tu habites et ce que tu aimes faire.",
+    "Schreib einer neuen Freundin oder einem neuen Freund: Name, Wohnort und Hobbys.",
+    "Escribe un mensaje a un amigo nuevo: tu nombre, dónde vives y qué te gusta hacer."
+  ],
+  "task_writing_a1_1": [
+    "",
+    "صِف عائلتك: من هم وماذا يعملون.",
+    "Décris ta famille : qui sont-ils et que font-ils ?",
+    "Beschreib deine Familie: Wer sind sie und was machen sie?",
+    "Describe a tu familia: quiénes son y a qué se dedican."
+  ],
+  "task_writing_a2_0": [
+    "",
+    "اكتب رسالة إلى صديقك عن عطلة نهاية الأسبوع الماضية: ماذا فعلت؟ وهل استمتعت؟",
+    "Écris un e-mail à un ami sur ton dernier week-end : qu’as-tu fait ? As-tu aimé ?",
+    "Schreib einer Freundin oder einem Freund über dein letztes Wochenende: Was hast du gemacht? Hat es dir gefallen?",
+    "Escribe un correo a un amigo sobre tu último fin de semana: ¿qué hiciste? ¿Lo disfrutaste?"
+  ],
+  "task_writing_a2_1": [
+    "",
+    "صِف مكانك المفضل في مدينتك واشرح لماذا تحبه.",
+    "Décris ton endroit préféré dans ta ville et explique pourquoi tu l’aimes.",
+    "Beschreib deinen Lieblingsort in deiner Stadt und warum du ihn magst.",
+    "Describe tu lugar favorito de tu ciudad y explica por qué te gusta."
+  ],
+  "task_writing_b1_0": [
+    "",
+    "بعض الناس يفضّلون العمل من المنزل وآخرون من المكتب. أيهما تفضّل ولماذا؟ اذكر أمثلة.",
+    "Certains préfèrent le télétravail, d’autres le bureau. Que préfères-tu et pourquoi ? Donne des exemples.",
+    "Manche arbeiten lieber von zu Hause, andere im Büro. Was bevorzugst du und warum? Nenne Beispiele.",
+    "Unos prefieren trabajar desde casa y otros en la oficina. ¿Qué prefieres y por qué? Da ejemplos."
+  ],
+  "task_writing_b1_1": [
+    "",
+    "اكتب عن مشكلة حللتها في العمل أو الدراسة: ماذا حدث وماذا تعلّمت؟",
+    "Raconte un problème que tu as résolu au travail ou à l’école : que s’est-il passé et qu’as-tu appris ?",
+    "Schreib über ein Problem, das du in Beruf oder Schule gelöst hast: Was ist passiert, was hast du gelernt?",
+    "Escribe sobre un problema que resolviste en el trabajo o los estudios: qué pasó y qué aprendiste."
+  ],
+  "task_writing_b2_0": [
+    "",
+    "«وسائل التواصل الاجتماعي ضررها أكبر من نفعها». إلى أي حد توافق؟ ادعم رأيك بأسباب وأمثلة.",
+    "« Les réseaux sociaux font plus de mal que de bien. » Dans quelle mesure es-tu d’accord ? Argumente avec des exemples.",
+    "„Soziale Medien schaden mehr, als sie nützen.“ Wie sehr stimmst du zu? Begründe mit Beispielen.",
+    "«Las redes sociales hacen más mal que bien». ¿Hasta qué punto estás de acuerdo? Argumenta con ejemplos."
+  ],
+  "task_writing_b2_1": [
+    "",
+    "اكتب رسالة رسمية إلى شركة تشكو فيها من تأخر طلب وتطلب حلًا.",
+    "Écris un e-mail formel à une entreprise pour te plaindre d’une commande en retard et demander une solution.",
+    "Schreib eine formelle E-Mail an eine Firma: Beschwerde über eine verspätete Bestellung und Bitte um eine Lösung.",
+    "Escribe un correo formal a una empresa quejándote de un pedido retrasado y pidiendo una solución."
+  ],
+  "task_writing_c1_0": [
+    "",
+    "ناقش مزايا الذكاء الاصطناعي وعيوبه في بيئة العمل، واختم برأي متوازن.",
+    "Discute les avantages et inconvénients de l’IA au travail et conclus de façon nuancée.",
+    "Erörtere Vor- und Nachteile künstlicher Intelligenz am Arbeitsplatz und ziehe ein ausgewogenes Fazit.",
+    "Analiza las ventajas y desventajas de la IA en el trabajo y termina con una conclusión equilibrada."
+  ],
+  "task_writing_c1_1": [
+    "",
+    "اكتب مقترحًا لمديرك بتغيير واحد يحسّن إنتاجية الفريق، وعلّل اقتراحك.",
+    "Écris une proposition à ton manager pour un changement qui améliorerait la productivité de l’équipe, et justifie-la.",
+    "Schreib deiner Führungskraft einen Vorschlag für eine Änderung, die das Team produktiver macht, und begründe ihn.",
+    "Escribe una propuesta a tu jefe con un cambio que mejore la productividad del equipo y justifícala."
+  ],
+  "task_writing_c2_0": [
+    "",
+    "قيّم تقييمًا نقديًا فكرة أن النمو الاقتصادي وحماية البيئة لا يجتمعان.",
+    "Évalue de façon critique l’idée que croissance économique et protection de l’environnement sont incompatibles.",
+    "Bewerte kritisch die Behauptung, Wirtschaftswachstum und Umweltschutz seien grundsätzlich unvereinbar.",
+    "Evalúa críticamente la idea de que el crecimiento económico y la protección del medio ambiente son incompatibles."
+  ],
+  "task_writing_c2_1": [
+    "",
+    "اكتب مقال رأي مقنعًا مع أسبوع عمل من أربعة أيام أو ضده، وردّ على الرأي المخالف.",
+    "Écris une tribune convaincante pour ou contre la semaine de quatre jours, en anticipant les objections.",
+    "Schreib eine überzeugende Kolumne für oder gegen die Vier-Tage-Woche und geh auf Gegenargumente ein.",
+    "Escribe una columna persuasiva a favor o en contra de la semana laboral de cuatro días, anticipando objeciones."
+  ],
+  "task_speaking_a1_0": [
+    "",
+    "عرّف بنفسك: اسمك، وعمرك، وعملك أو دراستك، وهواياتك.",
+    "Présente-toi : ton nom, ton âge, ton travail ou tes études et tes loisirs.",
+    "Stell dich vor: Name, Alter, Beruf oder Studium und Hobbys.",
+    "Preséntate: tu nombre, edad, trabajo o estudios y aficiones."
+  ],
+  "task_speaking_a1_1": [
+    "",
+    "صِف منزلك: ما الغرف التي فيه؟",
+    "Décris ta maison ou ton appartement : quelles pièces y a-t-il ?",
+    "Beschreib deine Wohnung oder dein Haus: Welche Zimmer gibt es?",
+    "Describe tu casa o piso: ¿qué habitaciones tiene?"
+  ],
+  "task_speaking_a2_0": [
+    "",
+    "تحدّث عن يومك المعتاد في أيام الأسبوع.",
+    "Parle de ta journée habituelle en semaine.",
+    "Erzähl von deinem normalen Tagesablauf unter der Woche.",
+    "Habla de tu rutina diaria entre semana."
+  ],
+  "task_speaking_a2_1": [
+    "",
+    "احكِ عن رحلة قمت بها: إلى أين ذهبت وماذا فعلت؟",
+    "Raconte un voyage : où es-tu allé et qu’as-tu fait ?",
+    "Erzähl von einer Reise: Wohin bist du gefahren und was hast du gemacht?",
+    "Cuenta un viaje que hiciste: adónde fuiste y qué hiciste."
+  ],
+  "task_speaking_b1_0": [
+    "",
+    "تحدّث عن شخص أثّر فيك، واشرح كيف.",
+    "Décris une personne qui t’a influencé et explique comment.",
+    "Beschreib eine Person, die dich geprägt hat, und erkläre wie.",
+    "Describe a una persona que te ha influido y explica cómo."
+  ],
+  "task_speaking_b1_1": [
+    "",
+    "ما مزايا العيش في مدينة كبيرة وعيوبه؟",
+    "Quels sont les avantages et inconvénients de vivre dans une grande ville ?",
+    "Was sind Vor- und Nachteile des Lebens in einer Großstadt?",
+    "¿Qué ventajas y desventajas tiene vivir en una gran ciudad?"
+  ],
+  "task_speaking_b2_0": [
+    "",
+    "هل ينبغي أن يكون التعليم الجامعي مجانيًا للجميع؟ عبّر عن رأيك بأسباب.",
+    "L’université devrait-elle être gratuite pour tous ? Donne ton avis avec des raisons.",
+    "Sollte ein Studium für alle kostenlos sein? Begründe deine Meinung.",
+    "¿Debería la universidad ser gratuita para todos? Da tu opinión con razones."
+  ],
+  "task_speaking_b2_1": [
+    "",
+    "صِف قرارًا صعبًا اتخذته وكيف توصّلت إليه.",
+    "Décris une décision difficile que tu as prise et comment tu l’as prise.",
+    "Beschreib eine schwierige Entscheidung und wie du sie getroffen hast.",
+    "Describe una decisión difícil que tomaste y cómo la tomaste."
+  ],
+  "task_speaking_c1_0": [
+    "",
+    "كيف تغيّر التكنولوجيا طريقة بناء الناس لعلاقاتهم؟ ناقش الجانبين.",
+    "Comment la technologie change-t-elle nos relations ? Présente les deux côtés.",
+    "Wie verändert Technik die Art, wie Menschen Beziehungen aufbauen? Beleuchte beide Seiten.",
+    "¿Cómo está cambiando la tecnología la forma de relacionarnos? Analiza ambos lados."
+  ],
+  "task_speaking_c1_1": [
+    "",
+    "ما الذي يصنع قائدًا جيدًا؟ استعن بأمثلة من العمل أو التاريخ أو تجربتك.",
+    "Qu’est-ce qui fait un bon leader ? Donne des exemples tirés du travail, de l’histoire ou de ton expérience.",
+    "Was macht eine gute Führungskraft aus? Nutze Beispiele aus Beruf, Geschichte oder eigener Erfahrung.",
+    "¿Qué hace a un buen líder? Usa ejemplos del trabajo, la historia o tu experiencia."
+  ],
+  "task_speaking_c2_0": [
+    "",
+    "إلى أي حد ينبغي للحكومات أن تنظّم ما يقوله الناس على الإنترنت؟",
+    "Dans quelle mesure les gouvernements devraient-ils encadrer ce qu’on dit en ligne ?",
+    "Inwieweit sollten Regierungen regeln, was Menschen online sagen dürfen?",
+    "¿Hasta qué punto deberían los gobiernos regular lo que se dice en internet?"
+  ],
+  "task_speaking_c2_1": [
+    "",
+    "هل يمكن تبرير التضحية بالخصوصية الفردية من أجل أمن المجتمع؟",
+    "Est-il parfois justifiable de sacrifier la vie privée au nom de la sécurité collective ?",
+    "Ist es je gerechtfertigt, die Privatsphäre des Einzelnen der kollektiven Sicherheit zu opfern?",
+    "¿Es justificable sacrificar la privacidad individual por la seguridad colectiva?"
+  ],
+  "tests_ai_bad_questions": [
+    "The AI didn't return usable questions. Try again.",
+    "لم يُرجع الذكاء الاصطناعي أسئلة صالحة. حاول مرة أخرى.",
+    "L'IA n'a pas renvoyé de questions utilisables. Réessaie.",
+    "Die KI hat keine brauchbaren Fragen geliefert. Versuch es noch einmal.",
+    "La IA no devolvió preguntas válidas. Inténtalo de nuevo."
+  ],
+  "tests_ai_bad_passage": [
+    "The AI didn't return a usable text. Try again.",
+    "لم يُرجع الذكاء الاصطناعي نصًا صالحًا. حاول مرة أخرى.",
+    "L'IA n'a pas renvoyé de texte utilisable. Réessaie.",
+    "Die KI hat keinen brauchbaren Text geliefert. Versuch es noch einmal.",
+    "La IA no devolvió un texto válido. Inténtalo de nuevo."
+  ],
+  "tests_grading_failed": [
+    "Grading failed. Try again.",
+    "فشل التصحيح. حاول مرة أخرى.",
+    "La correction a échoué. Réessaie.",
+    "Die Bewertung ist fehlgeschlagen. Versuch es noch einmal.",
+    "La corrección falló. Inténtalo de nuevo."
+  ],
+  "tests_no_questions": [
+    "No questions are available right now.",
+    "لا توجد أسئلة متاحة الآن.",
+    "Aucune question n'est disponible pour le moment.",
+    "Gerade sind keine Fragen verfügbar.",
+    "No hay preguntas disponibles ahora mismo."
+  ],
+  "tests_subtitle": [
+    "Level tests and practice",
+    "اختبارات المستوى والتدريب",
+    "Tests de niveau et entraînement",
+    "Einstufungstests und Übungen",
+    "Pruebas de nivel y práctica"
+  ],
+  "tests_weekly": [
+    "Weekly test",
+    "اختبار الأسبوع",
+    "Test de la semaine",
+    "Wochentest",
+    "Prueba semanal"
+  ],
+  "tests_weekly_after_first": [
+    "After your first level test",
+    "بعد أول اختبار مستوى",
+    "Après ton premier test de niveau",
+    "Nach deinem ersten Einstufungstest",
+    "Después de tu primera prueba de nivel"
+  ],
+  "tests_weekly_ready": [
+    "Ready now!",
+    "جاهز الآن!",
+    "Prêt maintenant !",
+    "Jetzt bereit!",
+    "¡Lista ya!"
+  ],
+  "tests_weekly_in": [
+    "Days left: {days}",
+    "الأيام المتبقية: {days}",
+    "Jours restants : {days}",
+    "Noch {days} Tage",
+    "Días restantes: {days}"
+  ],
+  "tests_placement": [
+    "Level test",
+    "اختبار تحديد المستوى",
+    "Test de niveau",
+    "Einstufungstest",
+    "Prueba de nivel"
+  ],
+  "tests_placement_sub": [
+    "The full test (6 skills)",
+    "الاختبار الكامل (6 مهارات)",
+    "Le test complet (6 compétences)",
+    "Der komplette Test (6 Fertigkeiten)",
+    "La prueba completa (6 destrezas)"
+  ],
+  "tests_practice_level": [
+    "Practice level",
+    "مستوى التدريب",
+    "Niveau d'entraînement",
+    "Übungsniveau",
+    "Nivel de práctica"
+  ],
+  "tests_my_level": [
+    "My level",
+    "مستواي",
+    "Mon niveau",
+    "Mein Niveau",
+    "Mi nivel"
+  ],
+  "tests_history": [
+    "Your past tests",
+    "اختباراتك السابقة",
+    "Tes tests passés",
+    "Deine bisherigen Tests",
+    "Tus pruebas anteriores"
+  ],
+  "tests_history_empty": [
+    "You haven't taken any tests yet.",
+    "لم تُجرِ أي اختبار بعد.",
+    "Tu n'as encore passé aucun test.",
+    "Du hast noch keine Tests gemacht.",
+    "Aún no has hecho ninguna prueba."
+  ],
+  "tests_history_error": [
+    "Couldn't load your tests.",
+    "تعذّر تحميل اختباراتك.",
+    "Impossible de charger tes tests.",
+    "Deine Tests konnten nicht geladen werden.",
+    "No se pudieron cargar tus pruebas."
+  ],
+  "tests_correct_count": [
+    "{correct}/{total} correct",
+    "{correct}/{total} صحيحة",
+    "{correct}/{total} justes",
+    "{correct}/{total} richtig",
+    "{correct}/{total} correctas"
+  ],
+  "tests_question_n": [
+    "Question {n}",
+    "السؤال {n}",
+    "Question {n}",
+    "Frage {n}",
+    "Pregunta {n}"
+  ],
+  "tests_n_of": [
+    "{n} of {total}",
+    "{n} من {total}",
+    "{n} sur {total}",
+    "{n} von {total}",
+    "{n} de {total}"
+  ],
+  "tests_listen_now": [
+    "Listen carefully…",
+    "استمع بتركيز…",
+    "Écoute attentivement…",
+    "Hör genau zu…",
+    "Escucha con atención…"
+  ],
+  "tests_listen_and_answer": [
+    "Listen and answer",
+    "استمع وأجب",
+    "Écoute et réponds",
+    "Hör zu und antworte",
+    "Escucha y responde"
+  ],
+  "tests_plays_left": [
+    "Plays left: {n}",
+    "مرات الاستماع المتبقية: {n}",
+    "Écoutes restantes : {n}",
+    "Noch {n}-mal anhören",
+    "Reproducciones restantes: {n}"
+  ],
+  "tests_no_plays": [
+    "No plays left",
+    "انتهت مرات الاستماع",
+    "Plus d'écoute disponible",
+    "Keine Wiedergabe mehr übrig",
+    "No quedan reproducciones"
+  ],
+  "tests_play": [
+    "Play",
+    "تشغيل",
+    "Écouter",
+    "Abspielen",
+    "Reproducir"
+  ],
+  "tests_write_hint": [
+    "Write your answer here…",
+    "اكتب إجابتك هنا…",
+    "Écris ta réponse ici…",
+    "Schreib deine Antwort hier…",
+    "Escribe tu respuesta aquí…"
+  ],
+  "tests_words_count": [
+    "{words} words · about {target} needed",
+    "{words} كلمة · المطلوب نحو {target}",
+    "{words} mots · environ {target} attendus",
+    "{words} Wörter · etwa {target} verlangt",
+    "{words} palabras · unas {target} necesarias"
+  ],
+  "tests_min_words": [
+    "Write at least {n} words to submit",
+    "اكتب {n} كلمة على الأقل لتتمكن من التسليم",
+    "Écris au moins {n} mots pour envoyer",
+    "Schreib mindestens {n} Wörter, um abzugeben",
+    "Escribe al menos {n} palabras para enviar"
+  ],
+  "tests_submit": [
+    "Submit",
+    "سلِّم",
+    "Envoyer",
+    "Abgeben",
+    "Enviar"
+  ],
+  "tests_ai_grading": [
+    "The AI is grading…",
+    "الذكاء الاصطناعي يصحّح…",
+    "L'IA corrige…",
+    "Die KI bewertet…",
+    "La IA está corrigiendo…"
+  ],
+  "tests_speak_for": [
+    "Speak for about {seconds} seconds or more. If you stop, tap the mic again and carry on.",
+    "تحدّث نحو {seconds} ثانية أو أكثر. إن توقفت فاضغط الميكروفون مجددًا وأكمل.",
+    "Parle environ {seconds} secondes ou plus. Si tu t’arrêtes, touche à nouveau le micro et continue.",
+    "Sprich etwa {seconds} Sekunden oder länger. Wenn du aufhörst, tipp erneut aufs Mikro und mach weiter.",
+    "Habla unos {seconds} segundos o más. Si paras, toca el micro otra vez y sigue."
+  ],
+  "tests_listening_secs": [
+    "Listening… ({seconds} s)",
+    "أستمع إليك… ({seconds} ث)",
+    "Je t’écoute… ({seconds} s)",
+    "Ich höre zu… ({seconds} s)",
+    "Te escucho… ({seconds} s)"
+  ],
+  "tests_tap_speak": [
+    "Tap and speak",
+    "اضغط وتحدّث",
+    "Touche et parle",
+    "Tippen und sprechen",
+    "Toca y habla"
+  ],
+  "tests_spoke_secs": [
+    "You spoke for {seconds} seconds",
+    "تحدثت {seconds} ثانية",
+    "Tu as parlé {seconds} secondes",
+    "Du hast {seconds} Sekunden gesprochen",
+    "Hablaste {seconds} segundos"
+  ],
+  "tests_record": [
+    "Record",
+    "سجّل",
+    "Enregistrer",
+    "Aufnehmen",
+    "Grabar"
+  ],
+  "tests_stop_recording": [
+    "Stop recording",
+    "أوقف التسجيل",
+    "Arrêter l'enregistrement",
+    "Aufnahme beenden",
+    "Detener grabación"
+  ],
+  "tests_restart": [
+    "Start over",
+    "من البداية",
+    "Recommencer",
+    "Von vorn",
+    "Empezar de nuevo"
+  ],
+  "tests_crit_task": [
+    "Task",
+    "تنفيذ المطلوب",
+    "Consigne",
+    "Aufgabe",
+    "Tarea"
+  ],
+  "tests_crit_coherence": [
+    "Coherence",
+    "الترابط",
+    "Cohérence",
+    "Kohärenz",
+    "Coherencia"
+  ],
+  "tests_crit_vocabulary": [
+    "Vocabulary",
+    "المفردات",
+    "Vocabulaire",
+    "Wortschatz",
+    "Vocabulario"
+  ],
+  "tests_crit_grammar": [
+    "Grammar",
+    "القواعد",
+    "Grammaire",
+    "Grammatik",
+    "Gramática"
+  ],
+  "tests_crit_fluency": [
+    "Fluency",
+    "الطلاقة",
+    "Aisance",
+    "Flüssigkeit",
+    "Fluidez"
+  ],
+  "tests_crit_pronunciation": [
+    "Pronunciation",
+    "النطق",
+    "Prononciation",
+    "Aussprache",
+    "Pronunciación"
+  ],
+  "tests_top_mistakes": [
+    "Main mistakes",
+    "أهم الأخطاء",
+    "Principales erreurs",
+    "Wichtigste Fehler",
+    "Errores principales"
+  ],
+  "tests_improved": [
+    "An improved version of your answer",
+    "نسخة محسّنة من إجابتك",
+    "Une version améliorée de ta réponse",
+    "Eine verbesserte Fassung deiner Antwort",
+    "Una versión mejorada de tu respuesta"
+  ],
+  "tests_leave_title": [
+    "Leave the test?",
+    "أتخرج من الاختبار؟",
+    "Quitter le test ?",
+    "Test verlassen?",
+    "¿Salir de la prueba?"
+  ],
+  "tests_leave_body": [
+    "Finished sections are saved. When you come back you'll start the current section again.",
+    "الأقسام التي أنهيتها محفوظة، وستكمل من بداية القسم الحالي عند عودتك.",
+    "Les parties terminées sont enregistrées. À ton retour, tu reprendras la partie en cours depuis le début.",
+    "Fertige Teile sind gespeichert. Wenn du zurückkommst, beginnst du den aktuellen Teil neu.",
+    "Las secciones terminadas se guardan. Al volver empezarás de nuevo la sección actual."
+  ],
+  "tests_keep_going": [
+    "Keep going",
+    "أكمل",
+    "Continuer",
+    "Weitermachen",
+    "Seguir"
+  ],
+  "tests_leave": [
+    "Leave",
+    "اخرج",
+    "Quitter",
+    "Verlassen",
+    "Salir"
+  ],
+  "tests_placement_intro_title": [
+    "Let's find your exact level",
+    "لنعرف مستواك بدقة",
+    "Trouvons ton niveau exact",
+    "Finden wir dein genaues Niveau",
+    "Descubramos tu nivel exacto"
+  ],
+  "tests_weekly_intro_title": [
+    "Your weekly test is here",
+    "حان اختبار الأسبوع",
+    "Ton test de la semaine est là",
+    "Dein Wochentest ist da",
+    "Llegó tu prueba semanal"
+  ],
+  "tests_placement_intro_body": [
+    "The test adapts to you: right answers make it harder and wrong ones make it easier, until it finds your real level from A1 to C2. It measures six skills.",
+    "الاختبار يتكيّف معك: إن أجبت صحيحًا تصعب الأسئلة، وإن أخطأت تسهل، حتى يصل إلى مستواك الحقيقي من A1 إلى C2. ويقيس ست مهارات.",
+    "Le test s’adapte à toi : une bonne réponse le rend plus difficile, une erreur plus facile, jusqu’à trouver ton vrai niveau de A1 à C2. Il mesure six compétences.",
+    "Der Test passt sich dir an: Richtige Antworten machen ihn schwerer, falsche leichter, bis er dein echtes Niveau von A1 bis C2 findet. Er misst sechs Fertigkeiten.",
+    "La prueba se adapta a ti: si aciertas se vuelve más difícil y si fallas más fácil, hasta encontrar tu nivel real de A1 a C2. Mide seis destrezas."
+  ],
+  "tests_weekly_intro_body": [
+    "Like the level test but shorter, to see how far you came this week and update your level.",
+    "مثل اختبار تحديد المستوى لكنه أقصر، لنرى مدى تقدمك هذا الأسبوع ونحدّث مستواك.",
+    "Comme le test de niveau, en plus court, pour voir tes progrès de la semaine et mettre ton niveau à jour.",
+    "Wie der Einstufungstest, nur kürzer – um zu sehen, wie weit du diese Woche gekommen bist, und dein Niveau zu aktualisieren.",
+    "Como la prueba de nivel pero más corta, para ver cuánto avanzaste esta semana y actualizar tu nivel."
+  ],
+  "tests_plan_grammar": [
+    "{min}–{max} questions that adapt to your level",
+    "من {min} إلى {max} سؤالًا تتكيّف مع مستواك",
+    "{min}–{max} questions adaptées à ton niveau",
+    "{min}–{max} Fragen, die sich deinem Niveau anpassen",
+    "{min}–{max} preguntas que se adaptan a tu nivel"
+  ],
+  "tests_plan_vocabulary": [
+    "{min}–{max} questions",
+    "من {min} إلى {max} سؤالًا",
+    "{min}–{max} questions",
+    "{min}–{max} Fragen",
+    "{min}–{max} preguntas"
+  ],
+  "tests_plan_reading": [
+    "Texts with questions: {n}",
+    "نصوص وأسئلة عليها: {n}",
+    "Textes avec questions : {n}",
+    "Texte mit Fragen: {n}",
+    "Textos con preguntas: {n}"
+  ],
+  "tests_plan_listening": [
+    "Conversations to listen to (two plays at most): {n}",
+    "محادثات تستمع إليها (مرتين على الأكثر): {n}",
+    "Conversations à écouter (deux fois maximum) : {n}",
+    "Gespräche zum Anhören (höchstens zweimal): {n}",
+    "Conversaciones para escuchar (dos veces como máximo): {n}"
+  ],
+  "tests_plan_writing": [
+    "A topic to write about, graded by the AI",
+    "موضوع تكتب فيه ويصححه الذكاء الاصطناعي",
+    "Un sujet à rédiger, corrigé par l'IA",
+    "Ein Thema zum Schreiben, von der KI bewertet",
+    "Un tema para escribir, corregido por la IA"
+  ],
+  "tests_plan_speaking": [
+    "Questions to answer out loud: {n}",
+    "أسئلة تجيب عنها بصوتك: {n}",
+    "Questions à répondre à voix haute : {n}",
+    "Fragen, die du laut beantwortest: {n}",
+    "Preguntas para responder en voz alta: {n}"
+  ],
+  "tests_rules": [
+    "About {minutes} minutes · No dictionary or translation · If unsure, pick the closest answer · Use headphones and a quiet place for listening and speaking · You can leave and continue later.",
+    "نحو {minutes} دقيقة · بلا قاموس ولا ترجمة · إن لم تكن متأكدًا فاختر أقرب إجابة · تحتاج سماعة ومكانًا هادئًا للاستماع والتحدث · يمكنك الخروج والإكمال لاحقًا.",
+    "Environ {minutes} minutes · Ni dictionnaire ni traduction · En cas de doute, choisis la réponse la plus proche · Casque et endroit calme pour l’écoute et l’oral · Tu peux quitter et reprendre plus tard.",
+    "Etwa {minutes} Minuten · Kein Wörterbuch, keine Übersetzung · Wenn du unsicher bist, nimm die naheliegendste Antwort · Kopfhörer und ein ruhiger Ort fürs Hören und Sprechen · Du kannst aufhören und später weitermachen.",
+    "Unos {minutes} minutos · Sin diccionario ni traductor · Si dudas, elige la respuesta más cercana · Auriculares y un lugar tranquilo para escuchar y hablar · Puedes salir y seguir después."
+  ],
+  "tests_start": [
+    "Start the test",
+    "ابدأ الاختبار",
+    "Commencer le test",
+    "Test starten",
+    "Empezar la prueba"
+  ],
+  "tests_resume": [
+    "Continue where you left off",
+    "أكمل من حيث توقفت",
+    "Reprendre où tu t’es arrêté",
+    "Dort weitermachen, wo du aufgehört hast",
+    "Seguir donde lo dejaste"
+  ],
+  "tests_computing": [
+    "Working out your result…",
+    "نحسب نتيجتك…",
+    "Calcul de ton résultat…",
+    "Dein Ergebnis wird berechnet…",
+    "Calculando tu resultado…"
+  ],
+  "tests_preparing_reading": [
+    "Preparing the reading text…",
+    "نجهّز نص القراءة…",
+    "Préparation du texte…",
+    "Lesetext wird vorbereitet…",
+    "Preparando el texto…"
+  ],
+  "tests_preparing_listening": [
+    "Preparing the listening…",
+    "نجهّز الاستماع…",
+    "Préparation de l'écoute…",
+    "Hörtext wird vorbereitet…",
+    "Preparando el audio…"
+  ],
+  "tests_preparing_question": [
+    "Preparing the question…",
+    "نجهّز السؤال…",
+    "Préparation de la question…",
+    "Frage wird vorbereitet…",
+    "Preparando la pregunta…"
+  ],
+  "tests_preparing_task": [
+    "Preparing the task…",
+    "نجهّز المطلوب…",
+    "Préparation du sujet…",
+    "Aufgabe wird vorbereitet…",
+    "Preparando la tarea…"
+  ],
+  "tests_skip_section": [
+    "Skip {skill} (the result will be less precise)",
+    "تخطَّ قسم {skill} (ستكون النتيجة أقل دقة)",
+    "Passer {skill} (le résultat sera moins précis)",
+    "{skill} überspringen (das Ergebnis wird ungenauer)",
+    "Saltar {skill} (el resultado será menos preciso)"
+  ],
+  "tests_answer_all": [
+    "Answer every question",
+    "أجب عن كل الأسئلة",
+    "Réponds à toutes les questions",
+    "Beantworte alle Fragen",
+    "Responde todas las preguntas"
+  ],
+  "tests_next": [
+    "Next",
+    "التالي",
+    "Suivant",
+    "Weiter",
+    "Siguiente"
+  ],
+  "tests_skip_writing": [
+    "Skip writing",
+    "تخطَّ الكتابة",
+    "Passer l'écriture",
+    "Schreiben überspringen",
+    "Saltar la escritura"
+  ],
+  "tests_skip_speaking": [
+    "I can't record now, skip speaking",
+    "لا أستطيع التسجيل الآن، تخطَّ التحدث",
+    "Je ne peux pas enregistrer maintenant, passer l'oral",
+    "Ich kann gerade nicht aufnehmen, Sprechen überspringen",
+    "No puedo grabar ahora, saltar la expresión oral"
+  ],
+  "tests_grade_failed": [
+    "Couldn't grade it right now: {error}. Your text is still here, try again.",
+    "تعذّر التصحيح الآن: {error}. ما كتبته ما زال موجودًا، حاول مرة أخرى.",
+    "Impossible de corriger maintenant : {error}. Ton texte est toujours là, réessaie.",
+    "Bewertung gerade nicht möglich: {error}. Dein Text ist noch da, versuch es erneut.",
+    "No se pudo corregir ahora: {error}. Tu texto sigue aquí, inténtalo de nuevo."
+  ],
+  "tests_rate_failed": [
+    "Couldn't rate it right now: {error}. Try sending it again.",
+    "تعذّر التقييم الآن: {error}. حاول الإرسال مرة أخرى.",
+    "Impossible d'évaluer maintenant : {error}. Renvoie-le.",
+    "Bewertung gerade nicht möglich: {error}. Schick es noch einmal.",
+    "No se pudo evaluar ahora: {error}. Envíalo otra vez."
+  ],
+  "tests_save_failed": [
+    "Couldn't save the result: {error}",
+    "تعذّر حفظ النتيجة: {error}",
+    "Impossible d'enregistrer le résultat : {error}",
+    "Ergebnis konnte nicht gespeichert werden: {error}",
+    "No se pudo guardar el resultado: {error}"
+  ],
+  "tests_preparing_practice": [
+    "Preparing the test… the first time can take a few seconds",
+    "نجهّز الاختبار… قد تستغرق المرة الأولى بضع ثوانٍ",
+    "Préparation du test… la première fois peut prendre quelques secondes",
+    "Test wird vorbereitet… beim ersten Mal kann das ein paar Sekunden dauern",
+    "Preparando la prueba… la primera vez puede tardar unos segundos"
+  ],
+  "tests_see_result": [
+    "See the result",
+    "اعرض النتيجة",
+    "Voir le résultat",
+    "Ergebnis ansehen",
+    "Ver el resultado"
+  ],
+  "tests_next_question": [
+    "Next question",
+    "السؤال التالي",
+    "Question suivante",
+    "Nächste Frage",
+    "Siguiente pregunta"
+  ],
+  "tests_transcript": [
+    "Conversation script",
+    "نص المحادثة",
+    "Transcription",
+    "Gesprächstext",
+    "Transcripción"
+  ],
+  "tests_check": [
+    "Check",
+    "صحّح",
+    "Corriger",
+    "Prüfen",
+    "Corregir"
+  ],
+  "tests_next_text": [
+    "Next text",
+    "النص التالي",
+    "Texte suivant",
+    "Nächster Text",
+    "Siguiente texto"
+  ],
+  "tests_adv_above": [
+    "You performed above {level} here ({got}).",
+    "أداؤك هنا أعلى من {level} ({got}).",
+    "Ici, tu as fait mieux que {level} ({got}).",
+    "Hier lagst du über {level} ({got}).",
+    "Aquí rendiste por encima de {level} ({got})."
+  ],
+  "tests_adv_below": [
+    "This was a little above your current level ({got}). That's fine, keep going.",
+    "هذا التمرين أعلى قليلًا من مستواك الحالي ({got})، وهذا طبيعي، فاستمر.",
+    "C’était un peu au-dessus de ton niveau actuel ({got}). C’est normal, continue.",
+    "Das lag etwas über deinem aktuellen Niveau ({got}). Das ist normal, mach weiter.",
+    "Estaba algo por encima de tu nivel actual ({got}). Es normal, sigue."
+  ],
+  "tests_adv_on": [
+    "Right on level {level}.",
+    "مطابق لمستوى {level} تمامًا.",
+    "Pile au niveau {level}.",
+    "Genau auf Niveau {level}.",
+    "Justo en el nivel {level}."
+  ],
+  "tests_adv_easy": [
+    "Excellent! This level is easy for you.",
+    "ممتاز! هذا المستوى سهل عليك.",
+    "Excellent ! Ce niveau est facile pour toi.",
+    "Ausgezeichnet! Dieses Niveau fällt dir leicht.",
+    "¡Excelente! Este nivel te resulta fácil."
+  ],
+  "tests_adv_good": [
+    "Good! Stay at this level.",
+    "جيد! استمر في هذا المستوى.",
+    "Bien ! Reste à ce niveau.",
+    "Gut! Bleib auf diesem Niveau.",
+    "¡Bien! Sigue en este nivel."
+  ],
+  "tests_adv_hard": [
+    "This level is still a bit hard. Review the explanations and try again, or go down a level.",
+    "هذا المستوى ما زال صعبًا قليلًا. راجع الشرح وحاول مجددًا أو انزل مستوى.",
+    "Ce niveau est encore un peu difficile. Relis les explications et réessaie, ou descends d’un niveau.",
+    "Dieses Niveau ist noch etwas schwer. Lies die Erklärungen und versuch es erneut oder geh eine Stufe runter.",
+    "Este nivel aún es algo difícil. Repasa las explicaciones e inténtalo de nuevo, o baja un nivel."
+  ],
+  "tests_again_same": [
+    "Another test in this format",
+    "اختبار آخر بالشكل نفسه",
+    "Un autre test dans ce format",
+    "Noch ein Test in diesem Format",
+    "Otra prueba con este formato"
+  ],
+  "tests_try_level": [
+    "Try level {level}",
+    "جرّب مستوى {level}",
+    "Essayer le niveau {level}",
+    "Niveau {level} ausprobieren",
+    "Probar el nivel {level}"
+  ],
+  "tests_result_title": [
+    "Your result",
+    "نتيجتك",
+    "Ton résultat",
+    "Dein Ergebnis",
+    "Tu resultado"
+  ],
+  "tests_head_now": [
+    "Your level now",
+    "مستواك الآن",
+    "Ton niveau actuel",
+    "Dein aktuelles Niveau",
+    "Tu nivel ahora"
+  ],
+  "tests_head_up": [
+    "Congratulations! You moved up a level",
+    "تهانينا! ارتقيت مستوى",
+    "Bravo ! Tu as gagné un niveau",
+    "Glückwunsch! Du bist eine Stufe aufgestiegen",
+    "¡Enhorabuena! Subiste de nivel"
+  ],
+  "tests_head_down": [
+    "You dropped a little. It happens",
+    "تراجعت قليلًا، وهذا يحدث",
+    "Tu as un peu baissé. Ça arrive",
+    "Du bist etwas gesunken. Das kommt vor",
+    "Bajaste un poco. Pasa"
+  ],
+  "tests_head_same": [
+    "You held your level",
+    "حافظت على مستواك",
+    "Tu as gardé ton niveau",
+    "Du hast dein Niveau gehalten",
+    "Mantuviste tu nivel"
+  ],
+  "tests_progress_in": [
+    "{percent}% of {level} done, on the way to {next}",
+    "أنجزت {percent}% من مستوى {level} في الطريق إلى {next}",
+    "{percent} % de {level} accomplis, en route vers {next}",
+    "{percent} % von {level} geschafft, auf dem Weg zu {next}",
+    "{percent} % de {level} completado, camino de {next}"
+  ],
+  "tests_skills_detail": [
+    "Your skills in detail",
+    "مهاراتك بالتفصيل",
+    "Tes compétences en détail",
+    "Deine Fertigkeiten im Detail",
+    "Tus destrezas en detalle"
+  ],
+  "tests_skipped": [
+    "Skipped: {skills}. Your level was worked out from the rest and will be more precise once you do them in the weekly test.",
+    "تخطّيت: {skills}. حُسب مستواك من الباقي، وسيكون أدق إذا أجريتها في اختبار الأسبوع.",
+    "Passé : {skills}. Ton niveau a été calculé avec le reste ; il sera plus précis quand tu les feras au test de la semaine.",
+    "Übersprungen: {skills}. Dein Niveau wurde aus dem Rest berechnet und wird genauer, wenn du sie im Wochentest machst.",
+    "Saltado: {skills}. Tu nivel se calculó con el resto y será más preciso cuando las hagas en la prueba semanal."
+  ],
+  "tests_strongest": [
+    "Your strongest skill",
+    "أقوى مهاراتك",
+    "Ton point fort",
+    "Deine stärkste Fertigkeit",
+    "Tu destreza más fuerte"
+  ],
+  "tests_weakest": [
+    "Needs focus",
+    "تحتاج إلى تركيز",
+    "À travailler",
+    "Braucht Übung",
+    "Necesita atención"
+  ],
+  "tests_strong_note": [
+    "Keep it up",
+    "استمر هكذا",
+    "Continue comme ça",
+    "Weiter so",
+    "Sigue así"
+  ],
+  "tests_weak_note": [
+    "We'll focus on it in your daily plan",
+    "سنركّز عليها في خطتك اليومية",
+    "On s’y concentrera dans ton plan du jour",
+    "Darauf konzentrieren wir uns in deinem Tagesplan",
+    "Nos centraremos en ella en tu plan diario"
+  ],
+  "tests_rating_of": [
+    "{skill} rating",
+    "تقييم {skill}",
+    "Évaluation : {skill}",
+    "Bewertung: {skill}",
+    "Evaluación: {skill}"
+  ],
+  "tests_your_plan": [
+    "Your plan",
+    "خطتك",
+    "Ton plan",
+    "Dein Plan",
+    "Tu plan"
+  ],
+  "tests_plan_weakest": [
+    "Start each day with a short {skill} practice; it's your weakest skill.",
+    "ابدأ كل يوم بتدريب قصير في {skill}، فهي أضعف مهاراتك.",
+    "Commence chaque jour par un court entraînement en {skill} : c’est ton point faible.",
+    "Beginne jeden Tag mit einer kurzen Übung in {skill} – das ist deine schwächste Fertigkeit.",
+    "Empieza cada día con una práctica corta de {skill}: es tu destreza más débil."
+  ],
+  "tests_plan_weekly": [
+    "A weekly test every 7 days will update your level.",
+    "سيأتيك اختبار أسبوعي كل 7 أيام يحدّث مستواك.",
+    "Un test chaque semaine mettra ton niveau à jour.",
+    "Alle 7 Tage aktualisiert ein Wochentest dein Niveau.",
+    "Una prueba semanal cada 7 días actualizará tu nivel."
+  ],
+  "tests_lets_go": [
+    "Let's start",
+    "لنبدأ",
+    "C’est parti",
+    "Los geht’s",
+    "Empecemos"
+  ],
+  "tests_tip_a1_0": [
+    "Watch simple cartoons and kids’ videos with subtitles, and tap any word you don’t know.",
+    "شاهد رسومًا متحركة ومقاطع بسيطة مع الترجمة، واضغط على أي كلمة لا تعرفها.",
+    "Regarde des dessins animés simples sous-titrés et touche les mots inconnus.",
+    "Schau einfache Zeichentrick- und Kindervideos mit Untertiteln und tippe auf unbekannte Wörter.",
+    "Mira dibujos animados sencillos con subtítulos y toca las palabras que no conozcas."
+  ],
+  "tests_tip_a1_1": [
+    "Learn 5 words a day from My words and review them.",
+    "احفظ 5 كلمات يوميًا من قسم كلماتي وراجعها.",
+    "Apprends 5 mots par jour dans Mes mots et révise-les.",
+    "Lerne täglich 5 Wörter aus „Meine Wörter“ und wiederhole sie.",
+    "Aprende 5 palabras al día de Mis palabras y repásalas."
+  ],
+  "tests_tip_a1_2": [
+    "Take a short A1 grammar test every day.",
+    "أجرِ اختبار قواعد قصيرًا في مستوى A1 كل يوم.",
+    "Fais un petit test de grammaire A1 chaque jour.",
+    "Mach jeden Tag einen kurzen A1-Grammatiktest.",
+    "Haz cada día una prueba corta de gramática A1."
+  ],
+  "tests_tip_a2_0": [
+    "Everyday-life and travel videos at a slow pace.",
+    "مقاطع عن الحياة اليومية والسفر بسرعة بطيئة تناسبك.",
+    "Des vidéos sur la vie quotidienne et le voyage, à rythme lent.",
+    "Videos über Alltag und Reisen in langsamem Tempo.",
+    "Vídeos de la vida diaria y viajes a ritmo lento."
+  ],
+  "tests_tip_a2_1": [
+    "Write 3–4 sentences about your day, every day.",
+    "اكتب 3–4 جمل كل يوم عن يومك.",
+    "Écris 3–4 phrases sur ta journée chaque jour.",
+    "Schreib jeden Tag 3–4 Sätze über deinen Tag.",
+    "Escribe 3–4 frases sobre tu día cada día."
+  ],
+  "tests_tip_a2_2": [
+    "Focus on simple present and past tenses in practice.",
+    "ركّز على الأزمنة البسيطة (المضارع والماضي) في التدريب.",
+    "Concentre-toi sur le présent et le passé simples.",
+    "Konzentrier dich beim Üben auf einfache Gegenwart und Vergangenheit.",
+    "Céntrate en el presente y el pasado simples."
+  ],
+  "tests_tip_b1_0": [
+    "Try easy podcasts and videos on topics you like.",
+    "جرّب البودكاست السهلة ومقاطع يوتيوب في الموضوعات التي تحبها.",
+    "Essaie des podcasts faciles et des vidéos sur tes sujets préférés.",
+    "Probier leichte Podcasts und Videos zu Themen, die dich interessieren.",
+    "Prueba podcasts fáciles y vídeos sobre temas que te gusten."
+  ],
+  "tests_tip_b1_1": [
+    "Write a short email or opinion twice a week.",
+    "تدرّب على كتابة رسالة أو رأي قصير مرتين أسبوعيًا.",
+    "Écris un court e-mail ou avis deux fois par semaine.",
+    "Schreib zweimal pro Woche eine kurze E-Mail oder Meinung.",
+    "Escribe un correo u opinión breve dos veces por semana."
+  ],
+  "tests_tip_b1_2": [
+    "Start reading simplified books from the Books tab.",
+    "ابدأ قراءة الكتب المبسّطة من قسم الكتب.",
+    "Commence à lire des livres simplifiés dans l’onglet Livres.",
+    "Fang an, vereinfachte Bücher im Bereich Bücher zu lesen.",
+    "Empieza a leer libros simplificados en la sección Libros."
+  ],
+  "tests_tip_b2_0": [
+    "Watch films, series and interviews with subtitles in the same language only.",
+    "شاهد أفلامًا ومسلسلات ومقابلات بترجمة باللغة نفسها فقط.",
+    "Regarde films, séries et interviews avec sous-titres dans la même langue uniquement.",
+    "Schau Filme, Serien und Interviews nur mit Untertiteln in derselben Sprache.",
+    "Mira películas, series y entrevistas con subtítulos solo en el mismo idioma."
+  ],
+  "tests_tip_b2_1": [
+    "Practise IELTS Reading and Listening tests.",
+    "تدرّب على اختبارات IELTS Reading وListening.",
+    "Entraîne-toi aux épreuves IELTS Reading et Listening.",
+    "Übe IELTS Reading und Listening.",
+    "Practica las pruebas IELTS Reading y Listening."
+  ],
+  "tests_tip_b2_2": [
+    "Record yourself speaking for two minutes on a topic and review the rating.",
+    "سجّل نفسك وأنت تتحدث دقيقتين في موضوع وراجع التقييم.",
+    "Enregistre-toi deux minutes sur un sujet et relis l’évaluation.",
+    "Nimm dich zwei Minuten zu einem Thema auf und lies die Bewertung.",
+    "Grábate hablando dos minutos sobre un tema y revisa la evaluación."
+  ],
+  "tests_tip_c1_0": [
+    "Documentaries and lectures (TED, universities) without subtitles.",
+    "وثائقيات ومحاضرات (TED والجامعات) بلا ترجمة.",
+    "Documentaires et conférences (TED, universités) sans sous-titres.",
+    "Dokus und Vorträge (TED, Universitäten) ohne Untertitel.",
+    "Documentales y conferencias (TED, universidades) sin subtítulos."
+  ],
+  "tests_tip_c1_1": [
+    "Collocations and idioms are what will take you to C2.",
+    "التلازمات والتعابير الاصطلاحية هي ما سيرفعك إلى C2.",
+    "Les collocations et expressions idiomatiques te mèneront au C2.",
+    "Kollokationen und Redewendungen bringen dich zu C2.",
+    "Las colocaciones y los modismos te llevarán al C2."
+  ],
+  "tests_tip_c1_2": [
+    "Write opinion essays and practise IELTS Task 2.",
+    "اكتب مقالات رأي وتدرّب على IELTS Task 2.",
+    "Écris des essais argumentés et entraîne-toi à l’IELTS Task 2.",
+    "Schreib Meinungsaufsätze und übe IELTS Task 2.",
+    "Escribe ensayos de opinión y practica IELTS Task 2."
+  ],
+  "tests_tip_c2_0": [
+    "Read original (not simplified) books, news and analysis.",
+    "اقرأ كتبًا أصلية غير مبسّطة وأخبارًا ومقالات تحليلية.",
+    "Lis des livres originaux (non simplifiés), l’actualité et des analyses.",
+    "Lies Originalbücher (nicht vereinfacht), Nachrichten und Analysen.",
+    "Lee libros originales (no simplificados), noticias y análisis."
+  ],
+  "tests_tip_c2_1": [
+    "Work on style: business emails and formal essays.",
+    "تدرّب على الأسلوب: رسائل العمل والمقالات الرسمية.",
+    "Travaille le style : e-mails professionnels et essais formels.",
+    "Arbeite am Stil: Geschäfts-E-Mails und formelle Aufsätze.",
+    "Trabaja el estilo: correos de negocios y ensayos formales."
+  ],
+  "tests_tip_c2_2": [
+    "Keep your level with the weekly test and daily speaking.",
+    "حافظ على مستواك باختبار الأسبوع والتحدث يوميًا.",
+    "Maintiens ton niveau avec le test de la semaine et l’oral quotidien.",
+    "Halte dein Niveau mit dem Wochentest und täglichem Sprechen.",
+    "Mantén tu nivel con la prueba semanal y hablando a diario."
+  ]
+}

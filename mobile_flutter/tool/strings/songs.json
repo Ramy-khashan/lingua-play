@@ -1,0 +1,303 @@
+{
+  "songs_tab": [
+    "Songs",
+    "الأغاني",
+    "Chansons",
+    "Lieder",
+    "Canciones"
+  ],
+  "songs_search_hint": [
+    "Search a song or artist",
+    "ابحث عن أغنية أو فنان",
+    "Chercher une chanson ou un artiste",
+    "Lied oder Künstler suchen",
+    "Busca una canción o artista"
+  ],
+  "songs_for_level": [
+    "Songs for your level",
+    "أغانٍ تناسب مستواك",
+    "Chansons pour ton niveau",
+    "Lieder für dein Niveau",
+    "Canciones para tu nivel"
+  ],
+  "songs_results": [
+    "Results",
+    "النتائج",
+    "Résultats",
+    "Ergebnisse",
+    "Resultados"
+  ],
+  "songs_no_results": [
+    "No songs with timed lyrics found. Try another spelling.",
+    "لم نجد أغاني بكلمات متزامنة. جرّب كتابة أخرى.",
+    "Aucune chanson avec paroles synchronisées. Essaie une autre orthographe.",
+    "Keine Lieder mit synchronisiertem Text gefunden. Versuch eine andere Schreibweise.",
+    "No hay canciones con letra sincronizada. Prueba otra forma de escribirlo."
+  ],
+  "songs_headphones": [
+    "Wear headphones so the microphone hears only your voice.",
+    "استخدم سماعات الأذن حتى يسمع الميكروفون صوتك وحدك.",
+    "Mets des écouteurs pour que le micro n'entende que ta voix.",
+    "Nutze Kopfhörer, damit das Mikrofon nur deine Stimme hört.",
+    "Usa auriculares para que el micrófono oiga solo tu voz."
+  ],
+  "songs_best": [
+    "Best {score}",
+    "الأفضل {score}",
+    "Record {score}",
+    "Bestwert {score}",
+    "Récord {score}"
+  ],
+  "songs_no_lyrics": [
+    "We couldn't find lyrics for this song.",
+    "لم نعثر على كلمات هذه الأغنية.",
+    "Impossible de trouver les paroles de cette chanson.",
+    "Für dieses Lied wurde kein Text gefunden.",
+    "No encontramos la letra de esta canción."
+  ],
+  "songs_no_instrumental": [
+    "No karaoke version found for this song.",
+    "لم نعثر على نسخة كاريوكي لهذه الأغنية.",
+    "Aucune version karaoké trouvée pour cette chanson.",
+    "Keine Karaoke-Version für dieses Lied gefunden.",
+    "No encontramos versión karaoke de esta canción."
+  ],
+  "songs_too_short": [
+    "Sing at least a few lines, then finish.",
+    "غنِّ بضعة أسطر على الأقل، ثم أنهِ الأغنية.",
+    "Chante au moins quelques lignes, puis termine.",
+    "Sing mindestens ein paar Zeilen und beende dann.",
+    "Canta al menos unas líneas y luego termina."
+  ],
+  "songs_mic_denied": [
+    "Allow the microphone to sing and get feedback.",
+    "اسمح باستخدام الميكروفون لتغني وتحصل على التقييم.",
+    "Autorise le micro pour chanter et recevoir un retour.",
+    "Erlaube das Mikrofon, um zu singen und Feedback zu bekommen.",
+    "Permite el micrófono para cantar y recibir comentarios."
+  ],
+  "songs_choose_another": [
+    "Choose another song",
+    "اختر أغنية أخرى",
+    "Choisir une autre chanson",
+    "Anderes Lied wählen",
+    "Elegir otra canción"
+  ],
+  "songs_start": [
+    "Start singing",
+    "ابدأ الغناء",
+    "Commencer à chanter",
+    "Singen starten",
+    "Empezar a cantar"
+  ],
+  "songs_other_version": [
+    "Try another version",
+    "جرّب نسخة أخرى",
+    "Essayer une autre version",
+    "Andere Version probieren",
+    "Probar otra versión"
+  ],
+  "songs_recording_note": [
+    "Your voice is recorded only to review this song, then deleted.",
+    "يُسجَّل صوتك لتقييم هذه الأغنية فقط، ثم يُحذف.",
+    "Ta voix est enregistrée uniquement pour évaluer cette chanson, puis supprimée.",
+    "Deine Stimme wird nur zur Bewertung dieses Lieds aufgenommen und danach gelöscht.",
+    "Tu voz se graba solo para evaluar esta canción y luego se borra."
+  ],
+  "songs_ai_lyrics": [
+    "These lyrics were written by AI and may be a little off.",
+    "كتب الذكاء الاصطناعي هذه الكلمات، وقد لا تكون دقيقة تمامًا.",
+    "Ces paroles ont été écrites par l'IA et peuvent être un peu décalées.",
+    "Dieser Text wurde von der KI erstellt und kann leicht abweichen.",
+    "Esta letra la escribió la IA y puede no ser exacta."
+  ],
+  "songs_get_ready": [
+    "Get ready",
+    "استعد",
+    "Prépare-toi",
+    "Mach dich bereit",
+    "Prepárate"
+  ],
+  "songs_pause": [
+    "Pause",
+    "إيقاف مؤقت",
+    "Pause",
+    "Pause",
+    "Pausa"
+  ],
+  "songs_resume": [
+    "Resume",
+    "متابعة",
+    "Reprendre",
+    "Weiter",
+    "Continuar"
+  ],
+  "songs_restart": [
+    "Start over",
+    "من البداية",
+    "Recommencer",
+    "Neu beginnen",
+    "Empezar de nuevo"
+  ],
+  "songs_finish": [
+    "Finish",
+    "إنهاء",
+    "Terminer",
+    "Beenden",
+    "Terminar"
+  ],
+  "songs_lyrics_earlier": [
+    "Lyrics earlier",
+    "قدِّم الكلمات",
+    "Paroles plus tôt",
+    "Text früher",
+    "Letra antes"
+  ],
+  "songs_lyrics_later": [
+    "Lyrics later",
+    "أخِّر الكلمات",
+    "Paroles plus tard",
+    "Text später",
+    "Letra después"
+  ],
+  "songs_offset": [
+    "Timing {value} s",
+    "التوقيت {value} ث",
+    "Décalage {value} s",
+    "Versatz {value} s",
+    "Desfase {value} s"
+  ],
+  "songs_loading": [
+    "Getting the song ready…",
+    "نجهّز الأغنية…",
+    "Préparation de la chanson…",
+    "Das Lied wird vorbereitet…",
+    "Preparando la canción…"
+  ],
+  "songs_judging": [
+    "Listening to your singing…",
+    "نستمع إلى غنائك…",
+    "On écoute ton chant…",
+    "Wir hören dir zu…",
+    "Escuchando tu canto…"
+  ],
+  "songs_judging_hint": [
+    "This can take up to a minute.",
+    "قد يستغرق هذا دقيقة.",
+    "Cela peut prendre jusqu'à une minute.",
+    "Das kann bis zu einer Minute dauern.",
+    "Puede tardar hasta un minuto."
+  ],
+  "songs_score": [
+    "Your score",
+    "نتيجتك",
+    "Ton score",
+    "Deine Punktzahl",
+    "Tu puntuación"
+  ],
+  "songs_new_best": [
+    "New best!",
+    "أفضل نتيجة جديدة!",
+    "Nouveau record !",
+    "Neuer Bestwert!",
+    "¡Nuevo récord!"
+  ],
+  "songs_xp": [
+    "+{xp} XP",
+    "+{xp} نقطة خبرة",
+    "+{xp} XP",
+    "+{xp} XP",
+    "+{xp} XP"
+  ],
+  "songs_right": [
+    "Right",
+    "صحيح",
+    "Juste",
+    "Richtig",
+    "Bien"
+  ],
+  "songs_missed": [
+    "Missed",
+    "لم تُغنَّ",
+    "Manqué",
+    "Ausgelassen",
+    "Omitida"
+  ],
+  "songs_wrong": [
+    "Needs work",
+    "يحتاج تحسينًا",
+    "À travailler",
+    "Üben",
+    "Por mejorar"
+  ],
+  "songs_line_by_line": [
+    "Line by line",
+    "سطرًا سطرًا",
+    "Ligne par ligne",
+    "Zeile für Zeile",
+    "Línea por línea"
+  ],
+  "songs_heard": [
+    "Heard: {text}",
+    "سمعنا: {text}",
+    "Entendu : {text}",
+    "Gehört: {text}",
+    "Oímos: {text}"
+  ],
+  "songs_words_to_practice": [
+    "Words to practise",
+    "كلمات للتدريب",
+    "Mots à travailler",
+    "Wörter zum Üben",
+    "Palabras para practicar"
+  ],
+  "songs_sing_again": [
+    "Sing again",
+    "غنِّ مرة أخرى",
+    "Rechanter",
+    "Nochmal singen",
+    "Cantar otra vez"
+  ],
+  "songs_tap_line": [
+    "Tap a line to hear it again.",
+    "اضغط على سطر لتسمعه من جديد.",
+    "Touche une ligne pour la réécouter.",
+    "Tippe auf eine Zeile, um sie erneut zu hören.",
+    "Toca una línea para volver a oírla."
+  ],
+  "songs_load_failed": [
+    "Couldn't load this song. Try again.",
+    "تعذّر تحميل هذه الأغنية. حاول مرة أخرى.",
+    "Impossible de charger cette chanson. Réessaie.",
+    "Das Lied konnte nicht geladen werden. Versuch es noch einmal.",
+    "No se pudo cargar la canción. Inténtalo de nuevo."
+  ],
+  "songs_judge_failed": [
+    "Couldn't get your feedback. Your singing is kept: try again.",
+    "تعذّر الحصول على التقييم. غناؤك محفوظ، فحاول مرة أخرى.",
+    "Impossible d'obtenir ton retour. Ton chant est gardé : réessaie.",
+    "Feedback nicht verfügbar. Deine Aufnahme bleibt gespeichert: versuch es noch einmal.",
+    "No se pudo obtener tu evaluación. Tu grabación se guardó: inténtalo de nuevo."
+  ],
+  "songs_search_failed": [
+    "Search didn't work. Try again.",
+    "تعذّر البحث. حاول مرة أخرى.",
+    "La recherche a échoué. Réessaie.",
+    "Die Suche hat nicht geklappt. Versuch es noch einmal.",
+    "La búsqueda falló. Inténtalo de nuevo."
+  ],
+  "songs_video_wont_play": [
+    "This version won't play here. Try another version.",
+    "لا تعمل هذه النسخة هنا. جرّب نسخة أخرى.",
+    "Cette version ne se lit pas ici. Essaie une autre version.",
+    "Diese Version lässt sich hier nicht abspielen. Probier eine andere.",
+    "Esta versión no se reproduce aquí. Prueba otra versión."
+  ],
+  "songs_open_settings": [
+    "Open settings",
+    "افتح الإعدادات",
+    "Ouvrir les réglages",
+    "Einstellungen öffnen",
+    "Abrir ajustes"
+  ]
+}

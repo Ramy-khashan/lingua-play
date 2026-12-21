@@ -1,0 +1,702 @@
+{
+  "loading": [
+    "Loading",
+    "جارٍ التحميل",
+    "Chargement",
+    "Wird geladen",
+    "Cargando"
+  ],
+  "level_label": [
+    "Level {level}",
+    "المستوى {level}",
+    "Niveau {level}",
+    "Niveau {level}",
+    "Nivel {level}"
+  ],
+  "progress_label": [
+    "Progress {pct}%",
+    "التقدّم {pct}%",
+    "Progression {pct} %",
+    "Fortschritt {pct} %",
+    "Progreso {pct} %"
+  ],
+  "theme_light": [
+    "Light mode",
+    "الوضع الفاتح",
+    "Mode clair",
+    "Heller Modus",
+    "Modo claro"
+  ],
+  "theme_dark": [
+    "Dark mode",
+    "الوضع الداكن",
+    "Mode sombre",
+    "Dunkler Modus",
+    "Modo oscuro"
+  ],
+  "profile_edit_name": [
+    "Change your name",
+    "غيّر اسمك",
+    "Changer ton nom",
+    "Namen ändern",
+    "Cambiar tu nombre"
+  ],
+  "profile_your_name": [
+    "Your name",
+    "اسمك",
+    "Ton nom",
+    "Dein Name",
+    "Tu nombre"
+  ],
+  "profile_streak_label": [
+    "Days in a row: {n}",
+    "أيام متتالية: {n}",
+    "Jours d'affilée : {n}",
+    "Tage in Folge: {n}",
+    "Días seguidos: {n}"
+  ],
+  "profile_today_goal": [
+    "Today's goal",
+    "هدف اليوم",
+    "Objectif du jour",
+    "Tagesziel",
+    "Meta de hoy"
+  ],
+  "profile_goal_of": [
+    "{xp} of {goal} XP",
+    "{xp} من {goal} XP",
+    "{xp} sur {goal} XP",
+    "{xp} von {goal} XP",
+    "{xp} de {goal} XP"
+  ],
+  "profile_goal_done": [
+    "Goal reached ({xp} XP)",
+    "حققتَ هدفك ({xp} XP)",
+    "Objectif atteint ({xp} XP)",
+    "Ziel erreicht ({xp} XP)",
+    "Meta cumplida ({xp} XP)"
+  ],
+  "profile_find_level": [
+    "Find your level",
+    "اعرف مستواك",
+    "Découvre ton niveau",
+    "Finde dein Niveau",
+    "Descubre tu nivel"
+  ],
+  "profile_your_level": [
+    "Your level: {level}",
+    "مستواك: {level}",
+    "Ton niveau : {level}",
+    "Dein Niveau: {level}",
+    "Tu nivel: {level}"
+  ],
+  "profile_to_next": [
+    "{pct}% of the way to {level}",
+    "قطعتَ {pct}% من الطريق إلى {level}",
+    "{pct} % du chemin vers {level}",
+    "{pct} % auf dem Weg zu {level}",
+    "{pct} % del camino hacia {level}"
+  ],
+  "profile_top_level": [
+    "You're at the top level",
+    "أنت في أعلى مستوى",
+    "Tu es au niveau le plus haut",
+    "Du bist auf dem höchsten Niveau",
+    "Estás en el nivel más alto"
+  ],
+  "profile_weekly_ready": [
+    "Your weekly test is ready",
+    "اختبار الأسبوع جاهز",
+    "Ton test de la semaine est prêt",
+    "Dein Wochentest ist bereit",
+    "Tu prueba semanal está lista"
+  ],
+  "profile_weekly_after_first": [
+    "The weekly test opens after your first level test",
+    "يُتاح اختبار الأسبوع بعد أول اختبار مستوى",
+    "Le test de la semaine s'ouvre après ton premier test de niveau",
+    "Der Wochentest startet nach deinem ersten Einstufungstest",
+    "La prueba semanal se abre tras tu primera prueba de nivel"
+  ],
+  "profile_weekly_in": [
+    "Weekly test · days left: {days}",
+    "اختبار الأسبوع · الأيام المتبقية: {days}",
+    "Test de la semaine · jours restants : {days}",
+    "Wochentest · noch {days} Tage",
+    "Prueba semanal · días restantes: {days}"
+  ],
+  "profile_plan_title": [
+    "Today's plan",
+    "خطة اليوم",
+    "Plan du jour",
+    "Plan für heute",
+    "Plan de hoy"
+  ],
+  "profile_plan_all_done": [
+    "You finished today's plan. Well done!",
+    "أنهيتَ خطة اليوم كلها. أحسنت!",
+    "Tu as fini le plan du jour. Bravo !",
+    "Du hast den Tagesplan geschafft. Super!",
+    "Terminaste el plan de hoy. ¡Bien hecho!"
+  ],
+  "profile_plan_all_done_streak": [
+    "You finished today's plan. Days in a row: {n}",
+    "أنهيتَ خطة اليوم كلها. أيام متتالية: {n}",
+    "Tu as fini le plan du jour. Jours d'affilée : {n}",
+    "Tagesplan geschafft. Tage in Folge: {n}",
+    "Terminaste el plan de hoy. Días seguidos: {n}"
+  ],
+  "profile_task_practice": [
+    "A short {skill} test",
+    "اختبار قصير في {skill}",
+    "Un court test de {skill}",
+    "Ein kurzer Test: {skill}",
+    "Una prueba corta de {skill}"
+  ],
+  "profile_task_practice_sub": [
+    "Your weakest skill, level {level}",
+    "أضعف مهاراتك، المستوى {level}",
+    "Ta compétence la plus faible, niveau {level}",
+    "Deine schwächste Fertigkeit, Niveau {level}",
+    "Tu destreza más débil, nivel {level}"
+  ],
+  "profile_task_watch": [
+    "Watch 10 minutes of video",
+    "شاهد 10 دقائق من الفيديو",
+    "Regarde 10 minutes de vidéo",
+    "Schau 10 Minuten Video",
+    "Mira 10 minutos de vídeo"
+  ],
+  "profile_task_watch_sub": [
+    "Minutes today: {n} of 10",
+    "دقائق اليوم: {n} من 10",
+    "Minutes aujourd'hui : {n} sur 10",
+    "Minuten heute: {n} von 10",
+    "Minutos hoy: {n} de 10"
+  ],
+  "profile_task_review": [
+    "Review your words",
+    "راجع كلماتك",
+    "Révise tes mots",
+    "Wiederhole deine Wörter",
+    "Repasa tus palabras"
+  ],
+  "plan_msg_0": [
+    "Fifteen minutes a day beats three hours once a week.",
+    "خمس عشرة دقيقة كل يوم أفضل من ثلاث ساعات مرة في الأسبوع.",
+    "Quinze minutes par jour valent mieux que trois heures une fois par semaine.",
+    "Fünfzehn Minuten am Tag sind besser als drei Stunden einmal pro Woche.",
+    "Quince minutos al día valen más que tres horas una vez por semana."
+  ],
+  "plan_msg_1": [
+    "Mistakes are part of learning; each one moves you forward.",
+    "الأخطاء جزء من التعلّم، وكل خطأ يقرّبك خطوة.",
+    "Les erreurs font partie de l'apprentissage ; chacune te fait avancer.",
+    "Fehler gehören zum Lernen; jeder bringt dich weiter.",
+    "Los errores son parte del aprendizaje; cada uno te hace avanzar."
+  ],
+  "plan_msg_2": [
+    "Speak even when you're unsure: fluency comes with practice.",
+    "تحدّث حتى لو لم تكن متأكدًا، فالطلاقة تأتي بالممارسة.",
+    "Parle même si tu n'es pas sûr : l'aisance vient avec la pratique.",
+    "Sprich, auch wenn du unsicher bist: Flüssigkeit kommt mit Übung.",
+    "Habla aunque no estés seguro: la fluidez llega con la práctica."
+  ],
+  "plan_msg_3": [
+    "One new word a day is 365 words a year.",
+    "كلمة جديدة كل يوم تعني 365 كلمة في السنة.",
+    "Un mot nouveau par jour, c'est 365 mots par an.",
+    "Ein neues Wort am Tag sind 365 Wörter im Jahr.",
+    "Una palabra nueva al día son 365 al año."
+  ],
+  "plan_msg_4": [
+    "The next level is closer than you think. Keep going.",
+    "المستوى التالي أقرب مما تظن، فواصل.",
+    "Le niveau suivant est plus proche que tu ne le crois. Continue.",
+    "Das nächste Niveau ist näher, als du denkst. Bleib dran.",
+    "El siguiente nivel está más cerca de lo que crees. Sigue."
+  ],
+  "plan_msg_5": [
+    "Listen to something you enjoy in {lang}: enjoyment is the fastest way to learn.",
+    "استمع إلى شيء تحبه باللغة {lang}، فالمتعة أسرع طريق للتعلّم.",
+    "Écoute quelque chose qui te plaît ({lang}) : le plaisir est le plus court chemin.",
+    "Hör dir etwas an, das dir gefällt ({lang}): Spaß ist der schnellste Weg zum Lernen.",
+    "Escucha algo que te guste en {lang}: disfrutar es la vía más rápida."
+  ],
+  "plan_msg_6": [
+    "Remember why you started, and make today one more day in your streak.",
+    "تذكّر لماذا بدأت، واجعل اليوم يومًا آخر في سلسلتك.",
+    "Souviens-toi pourquoi tu as commencé, et ajoute un jour à ta série.",
+    "Denk daran, warum du angefangen hast, und mach heute einen weiteren Tag deiner Serie.",
+    "Recuerda por qué empezaste y suma hoy un día más a tu racha."
+  ],
+  "plan_level_a1": [
+    "Focus on basic words and short sentences.",
+    "ركّز على الكلمات الأساسية والجمل القصيرة.",
+    "Concentre-toi sur les mots de base et les phrases courtes.",
+    "Konzentrier dich auf Grundwörter und kurze Sätze.",
+    "Céntrate en las palabras básicas y las frases cortas."
+  ],
+  "plan_level_a2": [
+    "Time for daily life: shopping, travel and talking about yourself.",
+    "حان وقت الحياة اليومية: التسوّق والسفر والحديث عن نفسك.",
+    "Place à la vie quotidienne : courses, voyages et parler de toi.",
+    "Zeit für den Alltag: Einkaufen, Reisen und über dich sprechen.",
+    "Hora de la vida diaria: compras, viajes y hablar de ti."
+  ],
+  "plan_level_b1": [
+    "Practise telling stories and giving your opinion in linked sentences.",
+    "تدرّب على سرد القصص وإبداء رأيك بجمل مترابطة.",
+    "Entraîne-toi à raconter et à donner ton avis avec des phrases liées.",
+    "Übe, Geschichten zu erzählen und deine Meinung in zusammenhängenden Sätzen zu sagen.",
+    "Practica contar historias y dar tu opinión con frases enlazadas."
+  ],
+  "plan_level_b2": [
+    "Widen your vocabulary and watch without translation.",
+    "وسّع مفرداتك وشاهد دون ترجمة.",
+    "Élargis ton vocabulaire et regarde sans traduction.",
+    "Erweitere deinen Wortschatz und schau ohne Übersetzung.",
+    "Amplía tu vocabulario y mira sin traducción."
+  ],
+  "plan_level_c1": [
+    "The fine details: collocations and tone.",
+    "التفاصيل الدقيقة: المتلازمات اللفظية ونبرة الكلام.",
+    "Les détails fins : collocations et ton.",
+    "Die feinen Details: Kollokationen und Tonfall.",
+    "Los detalles finos: colocaciones y tono."
+  ],
+  "plan_level_c2": [
+    "Keep your level with daily reading and speaking.",
+    "حافظ على مستواك بالقراءة والتحدّث يوميًا.",
+    "Garde ton niveau en lisant et en parlant chaque jour.",
+    "Halte dein Niveau mit täglichem Lesen und Sprechen.",
+    "Mantén tu nivel leyendo y hablando a diario."
+  ],
+  "profile_due_title": [
+    "Words to review: {n}",
+    "كلمات تحتاج إلى مراجعة: {n}",
+    "Mots à réviser : {n}",
+    "Wörter zum Wiederholen: {n}",
+    "Palabras por repasar: {n}"
+  ],
+  "profile_due_sub": [
+    "Five minutes is enough to lock them in",
+    "خمس دقائق تكفي لتثبيتها",
+    "Cinq minutes suffisent pour les fixer",
+    "Fünf Minuten reichen, um sie zu festigen",
+    "Cinco minutos bastan para fijarlas"
+  ],
+  "profile_word_of_day": [
+    "Word of the day",
+    "كلمة اليوم",
+    "Mot du jour",
+    "Wort des Tages",
+    "Palabra del día"
+  ],
+  "profile_continue_video": [
+    "Continue the video",
+    "أكمل الفيديو",
+    "Reprendre la vidéo",
+    "Video fortsetzen",
+    "Continuar el vídeo"
+  ],
+  "profile_continue_book": [
+    "Continue the book",
+    "أكمل الكتاب",
+    "Reprendre le livre",
+    "Buch fortsetzen",
+    "Continuar el libro"
+  ],
+  "profile_level_over_time": [
+    "Your level over time",
+    "مستواك مع الوقت",
+    "Ton niveau dans le temps",
+    "Dein Niveau im Verlauf",
+    "Tu nivel con el tiempo"
+  ],
+  "profile_no_results": [
+    "No results yet",
+    "لا توجد نتائج بعد",
+    "Pas encore de résultats",
+    "Noch keine Ergebnisse",
+    "Aún no hay resultados"
+  ],
+  "profile_no_results_body": [
+    "Take the level test; every weekly test adds a point here.",
+    "أجرِ اختبار تحديد المستوى، وكل اختبار أسبوعي سيضيف نقطة هنا.",
+    "Passe le test de niveau ; chaque test hebdomadaire ajoute un point ici.",
+    "Mach den Einstufungstest; jeder Wochentest fügt hier einen Punkt hinzu.",
+    "Haz la prueba de nivel; cada prueba semanal añade un punto aquí."
+  ],
+  "profile_first_result": [
+    "Your first result. The weekly test will show your progress.",
+    "هذه أول نتيجة لك، وسيُظهر اختبار الأسبوع تقدّمك.",
+    "Ton premier résultat. Le test de la semaine montrera tes progrès.",
+    "Dein erstes Ergebnis. Der Wochentest zeigt deinen Fortschritt.",
+    "Tu primer resultado. La prueba semanal mostrará tu progreso."
+  ],
+  "profile_went_up": [
+    "You went from {from} to {to}",
+    "انتقلتَ من {from} إلى {to}",
+    "Tu es passé de {from} à {to}",
+    "Du bist von {from} auf {to} gestiegen",
+    "Pasaste de {from} a {to}"
+  ],
+  "profile_steady": [
+    "Steady at {level}. Keep going and you'll move up.",
+    "ثابت على {level}. واصل وسترتقي.",
+    "Stable à {level}. Continue et tu monteras.",
+    "Stabil bei {level}. Bleib dran, dann steigst du auf.",
+    "Estable en {level}. Sigue y subirás."
+  ],
+  "profile_chart_label": [
+    "Level chart: from {from} to {to}",
+    "رسم بياني لمستواك: من {from} إلى {to}",
+    "Graphique du niveau : de {from} à {to}",
+    "Niveau-Diagramm: von {from} bis {to}",
+    "Gráfico de nivel: de {from} a {to}"
+  ],
+  "profile_words_empty": [
+    "Tap any word in a book or a video and save it; you'll find it here.",
+    "اضغط على أي كلمة في كتاب أو فيديو واحفظها، وستجدها هنا.",
+    "Touche un mot dans un livre ou une vidéo et enregistre-le : tu le retrouveras ici.",
+    "Tippe in einem Buch oder Video auf ein Wort und speichere es; du findest es hier.",
+    "Toca una palabra en un libro o vídeo y guárdala; la encontrarás aquí."
+  ],
+  "profile_words_counts": [
+    "Saved: {n} · mastered: {mastered} · to review: {due}",
+    "المحفوظة: {n} · المتقنة: {mastered} · للمراجعة: {due}",
+    "Enregistrés : {n} · maîtrisés : {mastered} · à réviser : {due}",
+    "Gespeichert: {n} · gelernt: {mastered} · fällig: {due}",
+    "Guardadas: {n} · dominadas: {mastered} · por repasar: {due}"
+  ],
+  "profile_no_review": [
+    "Nothing to review",
+    "لا مراجعة الآن",
+    "Rien à réviser",
+    "Nichts fällig",
+    "Nada que repasar"
+  ],
+  "profile_review_n": [
+    "Review {n}",
+    "راجع {n}",
+    "Réviser {n}",
+    "{n} wiederholen",
+    "Repasar {n}"
+  ],
+  "profile_all_words": [
+    "All my words",
+    "كل كلماتي",
+    "Tous mes mots",
+    "Alle meine Wörter",
+    "Todas mis palabras"
+  ],
+  "profile_stats": [
+    "Your stats",
+    "إحصاءاتك",
+    "Tes statistiques",
+    "Deine Statistik",
+    "Tus estadísticas"
+  ],
+  "profile_stat_streak": [
+    "Days in a row",
+    "أيام متتالية",
+    "Jours d'affilée",
+    "Tage in Folge",
+    "Días seguidos"
+  ],
+  "profile_stat_best": [
+    "Best streak",
+    "أطول سلسلة",
+    "Meilleure série",
+    "Beste Serie",
+    "Mejor racha"
+  ],
+  "profile_stat_xp": [
+    "XP",
+    "نقاط XP",
+    "XP",
+    "XP",
+    "XP"
+  ],
+  "profile_stat_saved": [
+    "Saved words",
+    "كلمات محفوظة",
+    "Mots enregistrés",
+    "Gespeicherte Wörter",
+    "Palabras guardadas"
+  ],
+  "profile_stat_mastered": [
+    "Mastered",
+    "كلمات متقنة",
+    "Maîtrisés",
+    "Gelernt",
+    "Dominadas"
+  ],
+  "profile_stat_time": [
+    "Learning time",
+    "وقت التعلّم",
+    "Temps d'étude",
+    "Lernzeit",
+    "Tiempo de estudio"
+  ],
+  "profile_minutes_short": [
+    "{n} min",
+    "{n} دقيقة",
+    "{n} min",
+    "{n} Min.",
+    "{n} min"
+  ],
+  "profile_hours_short": [
+    "{n} h",
+    "{n} ساعة",
+    "{n} h",
+    "{n} Std.",
+    "{n} h"
+  ],
+  "profile_last7": [
+    "Last 7 days",
+    "آخر 7 أيام",
+    "Les 7 derniers jours",
+    "Die letzten 7 Tage",
+    "Últimos 7 días"
+  ],
+  "profile_week_label": [
+    "XP in the last 7 days: {xp}",
+    "نقاط آخر 7 أيام: {xp}",
+    "XP des 7 derniers jours : {xp}",
+    "XP der letzten 7 Tage: {xp}",
+    "XP de los últimos 7 días: {xp}"
+  ],
+  "profile_leaderboard": [
+    "This week's ranking",
+    "ترتيب هذا الأسبوع",
+    "Classement de la semaine",
+    "Rangliste dieser Woche",
+    "Clasificación de la semana"
+  ],
+  "profile_board_empty": [
+    "No one has earned XP this week yet",
+    "لم يكسب أحد نقاطًا هذا الأسبوع بعد",
+    "Personne n'a encore gagné d'XP cette semaine",
+    "Diese Woche hat noch niemand XP gesammelt",
+    "Nadie ha ganado XP esta semana todavía"
+  ],
+  "day_short_1": [
+    "Mon",
+    "إثن",
+    "lun",
+    "Mo",
+    "lun"
+  ],
+  "day_short_2": [
+    "Tue",
+    "ثلا",
+    "mar",
+    "Di",
+    "mar"
+  ],
+  "day_short_3": [
+    "Wed",
+    "أرب",
+    "mer",
+    "Mi",
+    "mié"
+  ],
+  "day_short_4": [
+    "Thu",
+    "خمي",
+    "jeu",
+    "Do",
+    "jue"
+  ],
+  "day_short_5": [
+    "Fri",
+    "جمع",
+    "ven",
+    "Fr",
+    "vie"
+  ],
+  "day_short_6": [
+    "Sat",
+    "سبت",
+    "sam",
+    "Sa",
+    "sáb"
+  ],
+  "day_short_7": [
+    "Sun",
+    "أحد",
+    "dim",
+    "So",
+    "dom"
+  ],
+  "settings_title": [
+    "Settings",
+    "الإعدادات",
+    "Réglages",
+    "Einstellungen",
+    "Ajustes"
+  ],
+  "settings_app_language": [
+    "App language",
+    "لغة التطبيق",
+    "Langue de l'app",
+    "App-Sprache",
+    "Idioma de la app"
+  ],
+  "settings_learning": [
+    "Language you're learning",
+    "اللغة التي تتعلّمها",
+    "Langue que tu apprends",
+    "Sprache, die du lernst",
+    "Idioma que aprendes"
+  ],
+  "settings_native": [
+    "Your native language",
+    "لغتك الأم",
+    "Ta langue maternelle",
+    "Deine Muttersprache",
+    "Tu lengua materna"
+  ],
+  "settings_native_hint": [
+    "Translations and word meanings come in this language",
+    "تأتي الترجمات ومعاني الكلمات بهذه اللغة",
+    "Traductions et sens des mots arrivent dans cette langue",
+    "Übersetzungen und Wortbedeutungen kommen in dieser Sprache",
+    "Las traducciones y significados llegan en este idioma"
+  ],
+  "settings_level": [
+    "Your level",
+    "مستواك",
+    "Ton niveau",
+    "Dein Niveau",
+    "Tu nivel"
+  ],
+  "settings_level_note": [
+    "Set by your tests, and you can change it here. It shapes tests, suggested videos and simplified texts.",
+    "يُحدَّد من اختباراتك ويمكنك تغييره هنا، ويُستخدم في الاختبارات والفيديوهات المقترحة وتبسيط النصوص.",
+    "Fixé par tes tests, modifiable ici. Il oriente les tests, les vidéos suggérées et les textes simplifiés.",
+    "Wird durch deine Tests bestimmt und kann hier geändert werden. Es steuert Tests, Videovorschläge und vereinfachte Texte.",
+    "Lo fijan tus pruebas y puedes cambiarlo aquí. Ajusta pruebas, vídeos sugeridos y textos simplificados."
+  ],
+  "settings_level_failed": [
+    "The level couldn't be saved. Check your connection and try again.",
+    "تعذّر حفظ المستوى. تحقّق من الاتصال وحاول مرة أخرى.",
+    "Impossible d'enregistrer le niveau. Vérifie ta connexion et réessaie.",
+    "Das Niveau konnte nicht gespeichert werden. Prüfe deine Verbindung und versuch es erneut.",
+    "No se pudo guardar el nivel. Revisa tu conexión e inténtalo de nuevo."
+  ],
+  "settings_retake_placement": [
+    "Retake the level test",
+    "أعد اختبار تحديد المستوى",
+    "Refaire le test de niveau",
+    "Einstufungstest wiederholen",
+    "Repetir la prueba de nivel"
+  ],
+  "settings_goal": [
+    "Daily goal",
+    "الهدف اليومي",
+    "Objectif quotidien",
+    "Tagesziel",
+    "Meta diaria"
+  ],
+  "settings_goal_light": [
+    "Light {xp}",
+    "خفيف {xp}",
+    "Léger {xp}",
+    "Leicht {xp}",
+    "Ligera {xp}"
+  ],
+  "settings_goal_regular": [
+    "Regular {xp}",
+    "معتدل {xp}",
+    "Normal {xp}",
+    "Normal {xp}",
+    "Normal {xp}"
+  ],
+  "settings_goal_intense": [
+    "Intense {xp}",
+    "مكثّف {xp}",
+    "Intense {xp}",
+    "Intensiv {xp}",
+    "Intensa {xp}"
+  ],
+  "settings_voice": [
+    "Voice",
+    "الصوت",
+    "Voix",
+    "Stimme",
+    "Voz"
+  ],
+  "settings_speech_rate": [
+    "Speaking speed",
+    "سرعة النطق",
+    "Vitesse de lecture",
+    "Sprechtempo",
+    "Velocidad de voz"
+  ],
+  "settings_hear_sample": [
+    "Hear a sample",
+    "استمع إلى مثال",
+    "Écouter un exemple",
+    "Beispiel anhören",
+    "Escuchar un ejemplo"
+  ],
+  "settings_video": [
+    "Video",
+    "الفيديو",
+    "Vidéo",
+    "Video",
+    "Vídeo"
+  ],
+  "settings_subtitles": [
+    "Default subtitles",
+    "الترجمة الافتراضية",
+    "Sous-titres par défaut",
+    "Standard-Untertitel",
+    "Subtítulos por defecto"
+  ],
+  "settings_auto_pause_sub": [
+    "Helpful for beginners and shadowing",
+    "مفيد للمبتدئين وللتكرار خلف المتحدث",
+    "Utile pour débuter et pour le shadowing",
+    "Hilfreich für Anfänger und Shadowing",
+    "Útil para principiantes y para el shadowing"
+  ],
+  "settings_appearance": [
+    "Appearance",
+    "المظهر",
+    "Apparence",
+    "Darstellung",
+    "Apariencia"
+  ],
+  "settings_theme_system": [
+    "Automatic",
+    "تلقائي",
+    "Automatique",
+    "Automatisch",
+    "Automático"
+  ],
+  "settings_theme_light": [
+    "Light",
+    "فاتح",
+    "Clair",
+    "Hell",
+    "Claro"
+  ],
+  "settings_theme_dark": [
+    "Dark",
+    "داكن",
+    "Sombre",
+    "Dunkel",
+    "Oscuro"
+  ],
+  "settings_sign_out": [
+    "Sign out",
+    "تسجيل الخروج",
+    "Se déconnecter",
+    "Abmelden",
+    "Cerrar sesión"
+  ]
+}
