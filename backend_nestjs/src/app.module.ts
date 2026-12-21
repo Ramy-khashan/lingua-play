@@ -18,8 +18,10 @@ import { UsersModule } from './users/users.module.js';
         type: 'postgres',
         url: config.get<string>('DATABASE_URL'),
         autoLoadEntities: true,
-        // Auto-sync the schema in development only. Use migrations in production.
-        synchronize: config.get<string>('NODE_ENV') !== 'production',
+        // Auto-sync the schema in development, or when DB_SYNC=true (the demo deploy,
+        // which has no migrations yet).
+        synchronize:
+          config.get<string>('NODE_ENV') !== 'production' || config.get<string>('DB_SYNC') === 'true',
       }),
     }),
     UsersModule,

@@ -1,0 +1,34 @@
+# Render Blueprint for the demo API (free plan; sleeps after 15 minutes idle).
+# The database is on Neon: paste its connection string into DATABASE_URL when Render asks.
+services:
+  - type: web
+    name: linguaplay-demo-api
+    runtime: node
+    plan: free
+    rootDir: backend_nestjs
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm run start:prod
+    healthCheckPath: /api/v1/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: NODE_ENV
+        value: production
+      # No migrations yet, so the demo lets TypeORM create the schema.
+      - key: DB_SYNC
+        value: "true"
+      - key: APP_NAME
+        value: LinguaPlay API
+      - key: DATABASE_URL
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: JWT_EXPIRES_IN
+        value: 7d
+      - key: CORS_ORIGIN
+        value: https://linguaplay-admin-demo.web.app,https://linguaplay-admin-demo.firebaseapp.com,http://localhost:4200
+      - key: ADMIN_EMAIL
+        value: admin@example.com
+      - key: ADMIN_PASSWORD
+        sync: false
